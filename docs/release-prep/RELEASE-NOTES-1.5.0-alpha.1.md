@@ -20,8 +20,8 @@ It is free, open source (MIT), and needs no account. Nothing is installed on the
 
 ## Install
 
-1. Download `Droidwire-Suite-1.5.0-alpha.1-arm64.zip` below and open it.
-2. Drag **Droidwire Suite** into your Applications folder.
+1. Download `Droidwire-Suite-1.5.0-alpha.1-arm64.dmg` below and open it.
+2. Drag **Droidwire Suite** onto Applications.
 3. Open it. macOS will block it, because it is not signed by Apple. Close the message without moving the app to the Trash.
 4. Open **System Settings > Privacy & Security**, scroll down to the message about Droidwire Suite and choose **Open Anyway**.
 
@@ -70,10 +70,11 @@ The most useful thing you can report is **whether the desktop works on your phon
 
 ## Technical details
 
-The attached zip is the unchanged result of the [release build on GitHub](https://github.com/ajithonmain/droidwire/actions/runs/52703264321), made from commit `87e284601912407d5e96ea3f95989164d2a8cc64`. In that build 92 screen tests and 113 Rust tests passed. The zip was then downloaded and opened on an Apple Silicon Mac: it connected to the phone over USB, listed files and apps, and opened and closed the desktop. Mirroring, photos, storage and app windows were tested on the phone with a local build of the same code. Wi-Fi was tested with an earlier build and not repeated.
+The `.dmg` is the unchanged result of the [release build of commit `61947c8`](https://github.com/ajithonmain/droidwire/actions/runs/52760765482) and was added a few hours after the release. The `.zip` holds the same version of the app from an earlier build and is kept so that existing links work. It is the unchanged result of the [release build on GitHub](https://github.com/ajithonmain/droidwire/actions/runs/52703264321), made from commit `87e284601912407d5e96ea3f95989164d2a8cc64`. The code of the app did not change between the two builds. In both, 92 screen tests and 113 Rust tests passed, and each app was then opened on an Apple Silicon Mac: it connected to the phone over USB and opened and closed the desktop. Mirroring, photos, storage and app windows were tested on the phone with a local build of the same code. Wi-Fi was tested with an earlier build and not repeated.
 
 | File | Size | SHA-256 |
 |---|---|---|
+| `Droidwire-Suite-1.5.0-alpha.1-arm64.dmg` | 12,341,991 bytes | `4c6ab7c3831aff50ab384d37b47cf3ec7bab0b057d62b7a8212f487f23cdea01` |
 | `Droidwire-Suite-1.5.0-alpha.1-arm64.zip` | 10,624,709 bytes | `89378d9f97a19a9844157fa5934d47ab866ecc144da209f0e775b934f7286688` |
 
-To check your download, put `SHA256SUMS` in the same folder and run `shasum -a 256 -c SHA256SUMS`. It contains adb (built from the Android source), scrcpy 5.0.1 and other open source parts; their licences are in the app under **Droidwire Suite > Licenses**.
+To check your download, put `SHA256SUMS` in the same folder and run `shasum -a 256 --ignore-missing -c SHA256SUMS`. The app contains adb (built from the Android source), scrcpy 5.0.1 and other open source parts; their licences are in the app under **Droidwire Suite > Licenses**.

@@ -158,7 +158,7 @@
     <p>Downloads the same file, checks it, replaces an older Droidwire Suite and opens the app. Your settings are kept.</p>
     <div class="cmd"><pre tabindex="0"><code id="build-cmd">cd /tmp &amp;&amp;
 curl -fLO https://github.com/ajithonmain/droidwire/releases/download/v1.5.0-alpha.1/Droidwire-Suite-1.5.0-alpha.1-arm64.dmg &amp;&amp;
-echo "2ee4118c1e8890b90531bc25728dc4416c3a547ddc2d7807a6981dd9da876c22  Droidwire-Suite-1.5.0-alpha.1-arm64.dmg" | shasum -a 256 -c &amp;&amp;
+echo "4c6ab7c3831aff50ab384d37b47cf3ec7bab0b057d62b7a8212f487f23cdea01  Droidwire-Suite-1.5.0-alpha.1-arm64.dmg" | shasum -a 256 -c &amp;&amp;
 hdiutil attach -quiet -nobrowse -mountpoint /tmp/droidwire Droidwire-Suite-1.5.0-alpha.1-arm64.dmg &amp;&amp;
 rm -rf "/Applications/Droidwire Suite.app" &amp;&amp;
 ditto "/tmp/droidwire/Droidwire Suite.app" "/Applications/Droidwire Suite.app" &amp;&amp;

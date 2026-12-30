@@ -57,7 +57,7 @@ Hardware testing is manual and limited. **Verified on 1.4.1:** USB ADB and wirel
 
 Everything Droidwire needs is inside the app: **adb (with its libusb) and the video-thumbnail helper are bundled.** You do not need Homebrew, the Android SDK or any other download, and there is nothing to install on the phone. (Until the app is signed, macOS also asks for one extra step the first time - see Signing status below.)
 
-1. Download the `.zip` of Droidwire Suite from the [GitHub Releases page](https://github.com/ajithonmain/droidwire/releases), open it, and drag **Droidwire Suite** into **Applications**.
+1. Download the `.dmg` of Droidwire Suite from the [GitHub Releases page](https://github.com/ajithonmain/droidwire/releases), open it, and drag **Droidwire Suite** onto **Applications**.
 2. Open Droidwire Suite. Choose how to connect (USB or Wi-Fi); the app tells you the phone-side steps.
 
 **Signing status: not signed or notarized** (that needs an Apple Developer ID). macOS Gatekeeper therefore blocks a downloaded copy on first launch, as it does with any unsigned app. Close the message, open **System Settings > Privacy & Security** and choose **Open Anyway**. If that choice does not appear, or macOS says the app is damaged, clear the quarantine flag yourself, once:
