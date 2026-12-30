@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <title>Droidwire phone buttons</title>
+    <link rel="stylesheet" href="/companion/companion.css" />
+  </head>
+  <body>
+    <div id="bar" role="toolbar" aria-label="Phone buttons" title="Droidwire companion bar. Separate from the mirror window; sends Android Back, Home and Recents over ADB.">
+      <span class="tag">Droidwire</span>
+      <button type="button" data-action="back" aria-label="Back">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Back</span>
+      </button>
+      <button type="button" data-action="home" aria-label="Home">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span>Home</span>
+      </button>
+      <button type="button" data-action="recents" aria-label="Recents">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="6" y="6" width="12" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span>Recents</span>
+      </button>
+      <span id="note" role="status" aria-live="polite"></span>
+    </div>
+    <script type="module" src="/companion/companion.ts"></script>
+  </body>
+</html>

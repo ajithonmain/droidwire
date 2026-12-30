@@ -1,0 +1,16 @@
+# Build output and staged native tools of the old version
+!desktop/build/
+!desktop/build/icon.icns
+desktop/.vite/
+desktop/dist-electron/
+desktop/release/
+desktop/resources/adb
+desktop/resources/*.node
+desktop/resources/*.dylib
+desktop/resources/THIRD-PARTY-LICENSES.txt
+desktop/resources/droidwire-thumb
+!desktop/build/*.plist
+desktop/.builder-config.generated.json
+
+# Generated hardware-test fixtures (never commit)
+droidwire-fixtures*/
