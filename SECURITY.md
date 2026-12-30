@@ -13,9 +13,9 @@ This is a volunteer-run beta project: expect an acknowledgement but no guarantee
 
 ## Scope
 
-In scope: the Droidwire app and this repository - shell/command injection through file names, path traversal in downloads and temp files, the renderer/main-process boundary (IPC, navigation, preload), the loopback video-thumbnail server, handling of untrusted device data, and the build scripts.
+In scope: the Droidwire app and this repository - shell/command injection through file names, path traversal in downloads and temp files, the boundary between the screens and the Rust backend (commands and their arguments), the loopback server for video stills, the helper program that runs on the phone, handling of untrusted device data, and the build scripts.
 
-Out of scope: vulnerabilities in Electron, Chromium, `adb`, libmtp or libusb themselves (report those upstream, though we want to know if Droidwire ships an affected version), attacks that need an already-compromised Mac or an already-malicious renderer, and phones that the user has deliberately authorised for debugging.
+Out of scope: vulnerabilities in Tauri, WebKit, scrcpy, `adb` or libusb themselves (report those upstream, though we want to know if Droidwire ships an affected version), attacks that need an already-compromised Mac or already-malicious screens, and phones that the user has deliberately authorised for debugging.
 
 ## Supported versions
 

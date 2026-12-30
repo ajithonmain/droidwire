@@ -18,7 +18,7 @@ body:
     attributes:
       label: Which connection modes would it apply to?
       multiple: true
-      options: [USB (ADB), Wi-Fi (wireless ADB), MTP, All]
+      options: [USB (ADB), Wi-Fi (wireless ADB), Both]
   - type: markdown
     attributes:
       value: |

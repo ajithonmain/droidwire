@@ -1,5 +1,7 @@
 # Manual hardware verification checklist
 
+> The recorded runs are about the Electron version (1.4.x). For Droidwire Suite see [desktop-suite/STATUS.md](../desktop-suite/STATUS.md); the MTP and log file steps do not apply to it.
+
 Automated tests use fake devices; they cannot prove behaviour on a real phone. Work through the sections that apply and record the result with the phone model, Android version, Droidwire version and connection mode. Use disposable files - several steps delete, move or overwrite.
 
 **Test files to create on the phone** (in `/sdcard/DroidwireTest/`): `plain.txt`; `with space.txt`; `it's a "quote".txt`; `semi;colon & amp $(x) `backtick`.txt`; `unicode-éü-日本.txt`; a folder named `My 'Photos'; test` containing a few files and a subfolder; a ~1 GB file; an `.apk`; a `.heic` or `.pdf`; a short `.mp3` and `.mp4`; an empty file.

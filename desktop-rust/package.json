@@ -1,0 +1,41 @@
+{
+  "name": "droidwire",
+  "version": "1.5.0-alpha.1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "frontend": "vite build",
+    "build": "tauri build --bundles app",
+    "dev": "tauri dev",
+    "test": "npm run test:screens && npm run test:rust",
+    "harness": "node harness/run.mjs",
+    "test:screens": "node --test \"test/*.test.ts\"",
+    "test:rust": "cargo test --manifest-path src-tauri/Cargo.toml",
+    "stage": "bash scripts/stage-native.sh",
+    "harness:build": "npm run frontend && cargo build --manifest-path src-tauri/Cargo.toml --profile harness --features harness,tauri/custom-protocol",
+    "verify": "npm run typecheck && npm run frontend && npm test"
+  },
+  "devDependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/node": "^24.0.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.5.2",
+    "esbuild": "^0.25.12",
+    "postcss": "^8.5.15",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.3"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

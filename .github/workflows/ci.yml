@@ -5,13 +5,14 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   verify:
-    # Droidwire is a macOS app: the smoke test and the packaging scripts only make
-    # sense on a Mac runner. The release configuration ships no MTP, so nothing
-    # here compiles the MTP addon.
+    # Droidwire is a macOS app. CI has no phone attached, so transfers are only tested against a stand-in adb.
     runs-on: macos-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -19,20 +20,34 @@ jobs:
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: desktop-suite/package-lock.json
 
-      - name: Install dependencies (plain npm ci; no MTP addon)
-        run: npm ci
+      - name: Cache native tools
+        uses: actions/cache@v4
+        with:
+          path: |
+            native/.out
+            native/.cache
+          key: native-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('native/versions.env', 'native/build.sh', 'native/scrcpy.sh', 'native/thumb/**') }}
 
-      # The AVFoundation helper is a few seconds of swiftc; building it lets the
-      # thumbnail tests run for real instead of skipping
-      - name: Build thumbnail helper
-        run: bash native/thumb/build.sh
+      - name: Cache Rust build
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            desktop-suite/src-tauri/target
+          key: suite-${{ runner.os }}-${{ github.workflow }}-${{ hashFiles('desktop-suite/src-tauri/Cargo.lock') }}
 
-      - name: Typecheck, unit tests, production build
+      # About 20 minutes the first time; its inputs are pinned, so later runs only check the cache
+      - name: Build adb, libusb and the thumbnail helper
+        run: |
+          brew install cmake ninja pkgconf
+          bash native/build.sh
+
+      - name: Install dependencies and stage the tools
+        working-directory: desktop-suite
+        run: npm ci && npm run stage
+
+      - name: Type check, page build, screen tests, Rust tests
+        working-directory: desktop-suite
         run: npm run verify
-
-      # Launches the built app headless with a throwaway profile and no network.
-      # It checks the first-run UI and the renderer security boundary. It does
-      # NOT exercise USB/wireless ADB or MTP: CI has no phone attached.
-      - name: Smoke test (offline)
-        run: npm --prefix desktop run smoke

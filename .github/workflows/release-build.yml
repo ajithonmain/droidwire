@@ -1,17 +1,9 @@
 name: Release build
 
-# Builds the self-contained macOS app (adb from AOSP source, libusb, native
-# thumbnails), packages it, runs the package checks and the packaged-app smoke test,
-# and uploads the .dmg/.zip as workflow artifacts. It is manual (workflow_dispatch) and
-# never creates a tag or a release. It is deliberately NOT triggered by tags: a v* tag is
-# pushed when a release is published from artifacts that were already built and verified,
-# and a tag-triggered rebuild would produce different files and a second, competing release.
-# Publish with the procedure in docs/RELEASING.md.
+# Builds the self-contained macOS app and uploads it as a workflow artifact. It is manual and never creates a tag or a
+# release: a tag-triggered rebuild would produce other files than the ones that were tested.
 #
-# Signing is optional and driven by repository secrets. Without them the build is
-# UNSIGNED and says so. To sign and notarize, add these secrets (see docs/RELEASING.md):
-#   CSC_LINK, CSC_KEY_PASSWORD                      Developer ID Application certificate (.p12, base64)
-#   APPLE_API_KEY, APPLE_API_KEY_ID, APPLE_API_ISSUER   App Store Connect API key for notarytool
+# The app is signed ad hoc only. Developer ID signing and notarization need an Apple Developer account and are not set up.
 on:
   workflow_dispatch:
 
@@ -29,47 +21,50 @@ jobs:
         with:
           node-version: 24
           cache: npm
+          cache-dependency-path: desktop-suite/package-lock.json
 
-      - name: Build tools for the native toolchain
-        run: brew install cmake ninja pkgconf
-
-      # The native toolchain takes ~20 minutes to compile; its inputs are fully pinned
-      - name: Cache native toolchain
+      - name: Cache native tools
         uses: actions/cache@v4
         with:
           path: |
             native/.out
             native/.cache
-          key: native-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('native/versions.env', 'native/build.sh', 'native/thumb/**') }}
+          key: native-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('native/versions.env', 'native/build.sh', 'native/scrcpy.sh', 'native/thumb/**') }}
 
-      - name: Install JavaScript dependencies (plain npm ci; the release ships no MTP addon)
-        run: npm ci
+      - name: Cache Rust build
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            desktop-suite/src-tauri/target
+          key: suite-${{ runner.os }}-${{ github.workflow }}-${{ hashFiles('desktop-suite/src-tauri/Cargo.lock') }}
 
-      - name: Build native toolchain
-        run: bash native/build.sh
+      # About 20 minutes the first time; its inputs are pinned, so later runs only check the cache
+      - name: Build adb, libusb and the thumbnail helper
+        run: |
+          brew install cmake ninja pkgconf
+          bash native/build.sh
 
-      - name: Typecheck, tests, build
+      - name: Install dependencies and stage the tools
+        working-directory: desktop-suite
+        run: npm ci && npm run stage
+
+      - name: Type check, page build, screen tests, Rust tests
+        working-directory: desktop-suite
         run: npm run verify
 
-      - name: Package, sign if credentials exist, and check
-        env:
-          CSC_LINK: ${{ secrets.CSC_LINK }}
-          CSC_KEY_PASSWORD: ${{ secrets.CSC_KEY_PASSWORD }}
-          APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
-          APPLE_API_KEY_ID: ${{ secrets.APPLE_API_KEY_ID }}
-          APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
-        run: npm --prefix desktop run dist
-
-      - name: Smoke-test the packaged app (minimal environment, offline)
-        run: node desktop/driver.mjs --app desktop/release/mac-arm64/Droidwire.app
-
-      - name: Checksums
-        run: cd desktop/release && shasum -a 256 Droidwire-*.dmg Droidwire-*.zip | tee SHA256SUMS
+      - name: Package
+        working-directory: desktop-suite
+        run: |
+          npm run build
+          mkdir release
+          APP="src-tauri/target/release/bundle/macos/Droidwire Suite.app"
+          codesign --verify --deep --strict "$APP"
+          VERSION=$(node -p "require('./package.json').version")
+          ditto -c -k --keepParent "$APP" "release/Droidwire-Suite-$VERSION-arm64.zip"
+          cd release && shasum -a 256 *.zip | tee SHA256SUMS
 
       - uses: actions/upload-artifact@v4
         with:
-          name: droidwire-macos-arm64
-          path: |
-            desktop/release/Droidwire-*.dmg
-            desktop/release/Droidwire-*.zip
-            desktop/release/SHA256SUMS
+          name: droidwire-suite-macos-arm64
+          path: desktop-suite/release/

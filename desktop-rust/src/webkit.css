@@ -1,0 +1,11 @@
+/* WebKit paints a row's border once per cell when borders collapse, so a see-through line stacks up to nearly opaque.
+   Separate borders let each cell draw its own part once. The colour still comes from the row the screens styled. */
+table {
+  border-collapse: separate !important;
+  border-spacing: 0;
+}
+
+tr > td,
+tr > th {
+  border-bottom: inherit;
+}

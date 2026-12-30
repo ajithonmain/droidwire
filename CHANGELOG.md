@@ -1,6 +1,25 @@
 # Changelog
 
-Compiled from the repository's git history and the changes made for the open-source beta. Dates are commit dates. Versions are those set in `desktop/package.json`; the repository does not record which versions were published as releases beyond the `v1.0.0-beta` tag.
+Compiled from the repository's git history and the changes made for the open-source beta. Dates are commit dates. Versions up to 1.4.1 are the Electron app's (now in `electron-old/`); the repository does not record which versions were published as releases beyond the `v1.0.0-beta` tag.
+
+## 1.5.0-alpha.1 - 2026-12-30 (Droidwire Suite, early test version, unsigned)
+
+The main app is now Droidwire Suite: written in Rust (Tauri), a separate app beside the earlier versions, whose settings and bookmarks it takes over at the first launch.
+
+### Added
+- Pages for Overview, Files, Photos, Apps, Mirror, Desktop, Storage and Calls.
+- A desktop with the phone's apps in free windows, single apps in Mac windows of their own, and saved layouts.
+- Screen mirroring and recording with the bundled scrcpy 5.0.1.
+- Photo import by hand or when the phone connects, freeing up space for files that have an identical copy on the Mac, and a trash on the phone.
+- Notifications, clipboard both ways, contacts and calls, music controls.
+- Checksum verification of transfers, and transfers that survive a crash or a lost phone.
+
+### Changed
+- Folders are zipped on the Mac, never on the phone.
+- There is no log file. Help > Copy Diagnostics replaces it.
+
+### Removed
+- MTP, which 1.4.0 already left out.
 
 ## 1.4.1 - 2026-10-09 (beta prerelease, unsigned)
 

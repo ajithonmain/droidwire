@@ -15,14 +15,9 @@ dist/
 dist-electron/
 release/
 build/
-!desktop/build/
-!desktop/build/icon.icns
 out/
 
 # Electron / Vite
-desktop/.vite/
-desktop/dist-electron/
-desktop/release/
 
 # TypeScript
 *.tsbuildinfo
@@ -58,17 +53,9 @@ yarn-error.log*
 # OS temp
 Thumbs.db
 
-# Native binaries staged by desktop/scripts/bundle-native.sh
-desktop/resources/adb
-desktop/resources/*.node
-desktop/resources/*.dylib
-
 # Native toolchain build output and downloaded sources
 native/.out/
 native/.cache/
 
-# Generated at packaging time
-desktop/resources/THIRD-PARTY-LICENSES.txt
-desktop/resources/droidwire-thumb
-!desktop/build/*.plist
-desktop/.builder-config.generated.json
+# Generated hardware-test fixtures (never commit)
+droidwire-fixtures*/
