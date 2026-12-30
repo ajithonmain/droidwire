@@ -31,7 +31,7 @@ If that choice does not appear, or macOS says the app is damaged, run this once 
 xattr -dr com.apple.quarantine "/Applications/Droidwire Suite.app"
 ```
 
-Both ways tell macOS that you trust this copy. If you would rather not, you can read the code and [build it yourself](https://github.com/ajithonmain/droidwire#building-from-source).
+Both ways tell macOS that you trust this copy. If you would rather not, you can read the code and [build it yourself](https://github.com/ajithonmain/droidwire/blob/v1.5.0-alpha.1/README.md#building-from-source).
 
 ## Connect your phone
 

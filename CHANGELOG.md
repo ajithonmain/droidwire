@@ -2,7 +2,7 @@
 
 Compiled from the repository's git history and the changes made for the open-source beta. Dates are commit dates. Versions up to 1.4.1 are the Electron app's (now in `electron-old/`); the repository does not record which versions were published as releases beyond the `v1.0.0-beta` tag.
 
-## Unreleased - Droidwire Suite 1.5.0-alpha.1
+## 1.5.0-alpha.1 - 2026-12-30 (Droidwire Suite, early test version, unsigned)
 
 The main app is now Droidwire Suite: written in Rust (Tauri), a separate app beside the earlier versions, whose settings and bookmarks it takes over at the first launch.
 

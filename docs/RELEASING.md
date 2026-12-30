@@ -1,6 +1,6 @@
 # Releasing Droidwire Suite
 
-No release of Droidwire Suite exists yet. The steps for the Electron versions up to 1.4.1 are in [electron/RELEASING.md](electron/RELEASING.md).
+The first release of Droidwire Suite is 1.5.0-alpha.1 (2026-12-30), published as a prerelease before it was tried on a second phone or on a Mac that never had Droidwire. The steps for the Electron versions up to 1.4.1 are in [electron/RELEASING.md](electron/RELEASING.md).
 
 ## Before a release
 

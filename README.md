@@ -2,7 +2,7 @@
 
 Use an Android phone from a Mac: files, photos, storage, apps, notifications, clipboard, calls, screen mirroring and a desktop with the phone's apps in windows. Droidwire Suite is a macOS app written in Rust (Tauri) with React screens, and it talks to the phone over **USB ADB** or **wireless ADB**. Nothing is installed on the phone, and your data only travel over the cable or your local network - there is no cloud service, account or sign-up.
 
-> **This branch** holds Droidwire Suite, which has no release yet. The downloads up to 1.4.1 are the earlier Electron version, which gets no more updates. Its source is kept in [electron-old/](electron-old/README.md), and the files-only Rust version in [desktop-rust/](desktop-rust/STATUS.md). Status: [desktop-suite/STATUS.md](desktop-suite/STATUS.md).
+> **Droidwire Suite** is out as an early test version: [1.5.0-alpha.1](https://github.com/ajithonmain/droidwire/releases/tag/v1.5.0-alpha.1). The downloads up to 1.4.1 are the earlier Electron version, which gets no more updates. Its source is kept in [electron-old/](electron-old/README.md), and the files-only Rust version in [desktop-rust/](desktop-rust/STATUS.md). Status: [desktop-suite/STATUS.md](desktop-suite/STATUS.md).
 >
 > **Status: beta.** Release builds are self-contained (nothing to install first) but **not yet signed or notarized**, and behaviour has been verified on only a few phones (see [Verified devices](#verified-devices)). Keep backups of anything irreplaceable before large transfers or deletes.
 >
@@ -55,20 +55,18 @@ Hardware testing is manual and limited. **Verified on 1.4.1:** USB ADB and wirel
 
 ## Installing a release build
 
-This describes the releases up to 1.4.1. Droidwire Suite has no download yet; build it from source.
+Everything Droidwire needs is inside the app: **adb (with its libusb) and the video-thumbnail helper are bundled.** You do not need Homebrew, the Android SDK or any other download, and there is nothing to install on the phone. (Until the app is signed, macOS also asks for one extra step the first time - see Signing status below.)
 
-Everything Droidwire needs is inside the app: **adb (with its libusb) and the video-thumbnail helper are bundled.** You do not need Homebrew, the Android SDK or any other download, and there is nothing to install on the phone. (Until the app is signed, macOS also makes you run one Terminal command to open it - see Signing status below.)
+1. Download the `.zip` of Droidwire Suite from the [GitHub Releases page](https://github.com/ajithonmain/droidwire/releases), open it, and drag **Droidwire Suite** into **Applications**.
+2. Open Droidwire Suite. Choose how to connect (USB or Wi-Fi); the app tells you the phone-side steps.
 
-1. Download the `.dmg` from the [GitHub Releases page](https://github.com/ajithonmain/droidwire/releases), open it, and drag **Droidwire** onto **Applications**.
-2. Open Droidwire. Choose how to connect (USB or Wi-Fi); the app tells you the phone-side steps.
-
-**Signing status: not signed or notarized** (that needs an Apple Developer ID). macOS Gatekeeper therefore blocks a downloaded copy on first launch, usually with *"Droidwire is damaged and can't be opened"*. This is macOS's response to any unsigned, quarantined app. To open it anyway you must clear the quarantine flag yourself, once:
+**Signing status: not signed or notarized** (that needs an Apple Developer ID). macOS Gatekeeper therefore blocks a downloaded copy on first launch, as it does with any unsigned app. Close the message, open **System Settings > Privacy & Security** and choose **Open Anyway**. If that choice does not appear, or macOS says the app is damaged, clear the quarantine flag yourself, once:
 
 ```bash
-xattr -dr com.apple.quarantine /Applications/Droidwire.app
+xattr -dr com.apple.quarantine "/Applications/Droidwire Suite.app"
 ```
 
-(Click **Cancel** on the alert first, not "Move to Trash". Droidwire never removes this flag for you.) Prefer not to run an unsigned app? Build from source below and read the code first.
+(Do not choose "Move to Trash" on the alert. Droidwire never removes this flag for you.) Prefer not to run an unsigned app? Build from source below and read the code first.
 
 ### On the phone (Android requires these; no desktop app can skip them)
 
@@ -165,7 +163,7 @@ Earlier beta builds (up to 1.2.1) asked for an email address and sent it, with t
 
 Realistic next steps, in rough priority order. None are promises.
 
-1. Try Droidwire Suite on more phones and Android versions, then publish it as a beta.
+1. Try Droidwire Suite on more phones and Android versions, and move from the test version to a beta.
 2. Signed and notarized builds (needs an Apple Developer ID), then in-app update installation.
 3. Resumable downloads where the transport allows it; richer queue controls.
 4. A tested Intel build.
