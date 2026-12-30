@@ -1,0 +1,56 @@
+[package]
+name = "droidwire"
+version = "1.5.0-alpha.1"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[lib]
+name = "droidwire_lib"
+
+[features]
+# Test builds only: lets harness/run.mjs drive the real window. Never enable for a distributed build.
+harness = []
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-nspanel = "2.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+semver = "1"
+tokio = { version = "1", features = ["process", "time", "sync", "rt", "macros", "io-util", "net"] }
+base64 = "0.22"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+block2 = "0.6"
+libc = "0.2"
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", features = [
+    "NSAlert", "NSApplication", "NSAttributedString", "NSBezierPath", "NSButton", "NSButtonCell", "NSControl", "NSColor", "NSDragging", "NSDraggingItem", "NSDraggingSession", "NSEvent", "NSFilePromiseProvider", "NSFont", "NSGraphics", "NSGraphicsContext", "NSImage",
+    "NSOpenPanel", "NSPanel", "NSPasteboard", "NSResponder", "NSRunningApplication", "NSSavePanel", "NSScreen", "NSView", "NSWindow", "NSWorkspace", "block2", "objc2-core-graphics", "objc2-quartz-core",
+] }
+objc2-core-foundation = "0.3"
+objc2-core-graphics = { version = "0.3", features = ["CGWindow"] }
+objc2-foundation = "0.3"
+objc2-quartz-core = { version = "0.3", features = ["CALayer"] }
+objc2-user-notifications = "0.3"
+sha2 = "0.11"
+rusqlite = { version = "0.44.0", default-features = false }
+
+[profile.dev.package.sha2]
+opt-level = 3
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# Same code, quicker to build; for harness runs only
+[profile.harness]
+inherits = "release"
+lto = false
+codegen-units = 16

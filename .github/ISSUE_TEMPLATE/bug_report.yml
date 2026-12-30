@@ -25,7 +25,7 @@ body:
     id: connection
     attributes:
       label: Connection mode
-      options: [USB (ADB), Wi-Fi (wireless ADB), MTP]
+      options: [USB (ADB), Wi-Fi (wireless ADB)]
     validations:
       required: true
   - type: input
@@ -51,10 +51,9 @@ body:
   - type: textarea
     id: logs
     attributes:
-      label: Log excerpt
+      label: Diagnostics
       description: |
-        Help > Show Logs in Finder opens main.log. Paste the relevant lines. The log can contain
-        file names and paths from your phone - remove anything private first.
+        Help > Copy Diagnostics puts them on the clipboard. Paste them here and remove anything private first.
       render: text
   - type: checkboxes
     id: checks

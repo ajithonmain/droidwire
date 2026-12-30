@@ -4,7 +4,7 @@
 
 ## How it was verified
 
-- [ ] `npm run verify` passes (typecheck, tests, build)
+- [ ] `npm run verify` in `desktop-suite/` passes (typecheck, tests, build)
 - [ ] Added or updated tests for changed behaviour
 - [ ] Tried on a real phone (state which: model, connection mode) or marked as untested below
 
