@@ -8,6 +8,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "frontend": "vite build",
     "build": "tauri build --bundles app",
+    "dmg": "bash scripts/dmg.sh",
     "dev": "tauri dev",
     "test": "npm run test:screens && npm run test:rust",
     "harness": "node harness/run.mjs",

@@ -57,12 +57,7 @@ jobs:
         working-directory: desktop-suite
         run: |
           npm run build
-          mkdir release
-          APP="src-tauri/target/release/bundle/macos/Droidwire Suite.app"
-          codesign --verify --deep --strict "$APP"
-          VERSION=$(node -p "require('./package.json').version")
-          ditto -c -k --keepParent "$APP" "release/Droidwire-Suite-$VERSION-arm64.zip"
-          cd release && shasum -a 256 *.zip | tee SHA256SUMS
+          npm run dmg
 
       - uses: actions/upload-artifact@v4
         with:

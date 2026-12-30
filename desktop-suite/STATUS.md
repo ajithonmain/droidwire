@@ -337,6 +337,7 @@ bash ../native/build.sh         # once, about 20 minutes: adb, libusb, thumbnail
 npm run stage                   # puts those into resources/; nothing compiles without them
 npm run verify                  # TypeScript, page, screen tests, Rust tests
 npm run build                   # src-tauri/target/release/bundle/macos/*.app
+npm run dmg                     # packs that app into release/*.dmg, with SHA256SUMS
 ```
 
 Window tests (needs an authorized phone):
