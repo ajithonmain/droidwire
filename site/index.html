@@ -3,435 +3,176 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Droidwire - Free, open-source Android file transfer for Mac</title>
-<meta name="description" content="Free, open-source Android file transfer for Mac. Browse, transfer and edit phone files over USB or Wi-Fi. No account, no sign-up, no data collected, nothing to install on your phone.">
+<title>Droidwire Suite - Your whole Android phone in one Mac app</title>
+<meta name="description" content="Files, photos, storage, notifications, calls, mirroring and a desktop for your Android apps, all in one Mac app. By USB cable or Wi-Fi. Free, open source, nothing to install on the phone.">
 <link rel="canonical" href="https://droidwire.vercel.app/">
 <meta name="robots" content="index, follow">
-<link rel="icon" type="image/png" href="logo.png">
-<link rel="apple-touch-icon" href="logo.png">
-<meta name="theme-color" content="#fafaf8">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="suite/icon.png">
+<link rel="apple-touch-icon" href="suite/icon.png">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Droidwire">
-<meta property="og:title" content="Droidwire - Free, open-source Android file transfer for Mac">
-<meta property="og:description" content="Free, open-source Android file transfer for Mac. Browse, transfer and edit phone files over USB or Wi-Fi. No account, no sign-up, no data collected, nothing to install on your phone.">
+<meta property="og:site_name" content="Droidwire Suite">
+<meta property="og:title" content="Droidwire Suite - Your whole Android phone in one Mac app">
+<meta property="og:description" content="Files, photos, storage, notifications, calls, mirroring and a desktop for your Android apps, all in one Mac app. By USB cable or Wi-Fi. Free, open source, nothing to install on the phone.">
 <meta property="og:url" content="https://droidwire.vercel.app/">
 <meta property="og:image" content="https://droidwire.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Droidwire - Free, open-source Android file transfer for Mac">
-<meta name="twitter:description" content="Free, open-source Android file transfer for Mac. Browse, transfer and edit phone files over USB or Wi-Fi. No account, no sign-up, no data collected, nothing to install on your phone.">
+<meta name="twitter:title" content="Droidwire Suite - Your whole Android phone in one Mac app">
+<meta name="twitter:description" content="Files, photos, storage, notifications, calls, mirroring and a desktop for your Android apps, all in one Mac app. By USB cable or Wi-Fi. Free, open source, nothing to install on the phone.">
 <meta name="twitter:image" content="https://droidwire.vercel.app/og-image.png">
 <link rel="preload" href="fonts/Geist-0.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="demo.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Droidwire","operatingSystem":"macOS 12+","applicationCategory":"UtilitiesApplication","description":"Free, open-source Android to Mac file transfer over USB or Wi-Fi. No account, no sign-up, no data collected.","url":"https://droidwire.vercel.app/","downloadUrl":"https://github.com/ajithonmain/droidwire/releases/tag/v1.4.1","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ajith M Jose","url":"https://ajithmjose.com"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Droidwire Suite","operatingSystem":"macOS 12+","applicationCategory":"UtilitiesApplication","description":"Files, photos, storage, notifications, calls, mirroring and a desktop for your Android apps, all in one Mac app. By USB cable or Wi-Fi. Free, open source, nothing to install on the phone.","url":"https://droidwire.vercel.app/","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ajith M Jose","url":"https://ajithmjose.com"}}
 </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<svg class="sprite" aria-hidden="true"><symbol id="i-apps" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></symbol><symbol id="i-back" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol><symbol id="i-desktop" viewBox="0 0 24 24"><path d="M3 4h18v13H3zM8 21h8M12 17v4M6 7h7v6H6zM15 9h3M15 12h3"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.500a11 11 0 006 6L16 13l5 2v3a3 3 0 01-3 3A15 15 0 013 6a3 3 0 013-3z"/></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="M6 5l9 7-9 7zM18 5v14"/></symbol><symbol id="i-prev" viewBox="0 0 24 24"><path d="M18 5l-9 7 9 7zM6 5v14"/></symbol><symbol id="a-messages" viewBox="0 0 48 48"><rect width="48" height="48" rx="24" fill="#0f9d58"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M13 14h22v16H22l-6 5v-5h-3z"/></g></symbol><symbol id="a-photos" viewBox="0 0 48 48"><rect width="48" height="48" rx="24" fill="#e0533a"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="14" width="24" height="20" rx="3"/><path d="M12 30l7-7 6 6 4-4 7 6"/></g></symbol><symbol id="a-music" viewBox="0 0 48 48"><rect width="48" height="48" rx="24" fill="#8a3fd1"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 32V15l12-2v17"/><circle cx="17" cy="32" r="3"/><circle cx="29" cy="30" r="3"/></g></symbol><symbol id="a-calendar" viewBox="0 0 48 48"><rect width="48" height="48" rx="24" fill="#3b6fe0"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="14" width="22" height="21" rx="3"/><path d="M13 21h22M19 11v5M29 11v5"/></g></symbol><symbol id="a-notes" viewBox="0 0 48 48"><rect width="48" height="48" rx="24" fill="#dd9a10"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12h18v24H15zM20 19h8M20 25h8"/></g></symbol><symbol id="a-maps" viewBox="0 0 48 48"><rect width="48" height="48" rx="24" fill="#12919b"/><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M24 36s-9-9-9-15a9 9 0 0 1 18 0c0 6-9 15-9 15z"/><circle cx="24" cy="21" r="3"/></g></symbol></svg>
 
-<nav id="nav" aria-label="Main navigation">
-  <div class="wrap nav-in">
-    <a class="brand" href="#top"><img src="logo.png" alt="" width="26" height="26">Droidwire</a>
-    <div class="nav-links">
-      <a href="#connect">Connect</a>
-      <a href="#features">Features</a>
-      <a href="#open-source">Open source</a>
-      <a href="#install">Install</a>
-      <a href="#faq">FAQ</a>
-      <a class="gh" href="https://github.com/ajithonmain/droidwire"><svg class="gh-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a>
-      <a class="pill" href="https://github.com/ajithonmain/droidwire/releases/tag/v1.4.1">Download</a>
-    </div>
+<nav class="nav" aria-label="Main navigation"><div class="wrap">
+  <a class="brand" href="#top"><img src="suite/icon.png" alt="" width="38" height="38">Droidwire Suite</a>
+  <div class="links">
+    <a href="#desktop">Desktop</a>
+    <a href="#more">Features</a>
+    <a href="#connect">How to connect</a>
+    <a href="#free">Open source</a>
   </div>
-</nav>
+  <a class="btn small" href="#install">Get the Suite <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div></nav>
 
 <main id="main">
-<header class="hero" id="top">
-  <div class="wrap">
-    <span class="chip"><i></i>Free &amp; open source &middot; MIT &middot; No sign-up</span>
-    <h1>Android files, <span>on your Mac.</span></h1>
-    <p class="lede">Plug in your phone, browse it like a folder and move what you need at full USB speed. Free, with no account, no sign-up and no data collected.</p>
+<div class="tour" id="top">
+  <header class="pitch" data-step="desktop">
+    <h1><span>Your whole phone.</span> <span>One Mac app.</span></h1>
+    <p class="lede">Files, photos, calls, notifications, and a desktop for your Android apps. By cable or Wi-Fi.</p>
     <div class="cta">
-      <a class="btn" href="https://github.com/ajithonmain/droidwire/releases/tag/v1.4.1">Download for Mac <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7.5 8 11.5 12 7.5M3 14h10"/></svg></a>
-      <a class="btn ghost" href="https://github.com/ajithonmain/droidwire"><svg class="gh-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>View source</a>
+      <a class="btn" href="#install">Get the Suite <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="more" href="https://github.com/ajithonmain/droidwire/tree/suite-release">View on GitHub</a>
     </div>
-    <p class="fine">Apple Silicon &middot; macOS 12+ &middot; Unsigned build, <a href="#install">see the install guide</a></p>
-
-    <div class="stage">
-      <div class="demo-wrap" id="demo-wrap">
-        <div class="demo" id="demo" data-theme="light" tabindex="0" role="application" aria-label="Interactive demo of the Droidwire app with sample files">
-          <div class="d-title">
-            <div class="d-lights"><i></i><i></i><i></i></div>
-            <button class="d-ic" id="d-back" disabled aria-label="Back"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg></button>
-            <button class="d-ic" id="d-fwd" disabled aria-label="Forward"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></button>
-            <span class="d-sep"></span>
-            <span class="d-name" id="d-name">Weekend trip</span>
-            <span class="d-grow"></span>
-            <button class="d-ic" id="d-tabs" aria-label="Tabs"><svg viewBox="0 0 16 16"><rect x="2" y="4" width="12" height="9" rx="1.5"/><path d="M2 6.5h12"/></svg></button>
-            <button class="d-ic" id="d-tools" aria-label="Device tools"><svg viewBox="0 0 16 16"><path d="M10.5 2.5a3 3 0 0 0-2.7 4L2.5 11.8a1.3 1.3 0 0 0 1.8 1.8L9.6 8.3a3 3 0 0 0 4-2.7l-2 2-1.8-.3-.3-1.8z"/></svg></button>
-            <button class="d-ic" id="d-mark" aria-label="Bookmark"><svg viewBox="0 0 16 16"><path d="M4 2.5h8v11L8 10.5 4 13.5z"/></svg></button>
-            <button class="d-ic" id="d-theme" aria-label="Toggle dark mode"></button>
-            <span class="d-dev" id="d-dev"><b>Pixel 4a</b> 88%</span>
-            <button class="d-add" id="d-add" aria-label="Add device">+</button>
-            <span class="d-conn" id="d-conn"><span>Connected</span></span>
-            <button class="d-eject" id="d-eject">Eject</button>
-          </div>
-          <div class="d-body">
-            <aside class="d-side" id="d-side" aria-label="Locations"></aside>
-            <div class="d-main">
-              <div class="d-bar">
-                <div class="d-seg"><button id="d-vlist" class="on" aria-label="List view"><svg viewBox="0 0 16 16"><path d="M3 4h10M3 8h10M3 12h10"/></svg></button><button id="d-vgrid" aria-label="Grid view"><svg viewBox="0 0 16 16"><rect x="2.5" y="2.5" width="4.5" height="4.5" rx="1"/><rect x="9" y="2.5" width="4.5" height="4.5" rx="1"/><rect x="2.5" y="9" width="4.5" height="4.5" rx="1"/><rect x="9" y="9" width="4.5" height="4.5" rx="1"/></svg></button></div>
-                <span class="d-vsep"></span>
-                <select class="d-sel" id="d-type" aria-label="Filter by type"><option value="all">All</option><option value="dir">Folders</option><option value="img">Images</option><option value="vid">Video</option><option value="doc">Documents</option><option value="mp3">Audio</option><option value="zip">Archives</option></select>
-                <select class="d-sel" id="d-sort" aria-label="Sort by"><option value="name">Name</option><option value="size">Size</option><option value="date">Date</option></select>
-                <button class="d-btn" id="d-dir" aria-label="Reverse order"><svg viewBox="0 0 16 16"><path d="M8 13V3M4 7l4-4 4 4"/></svg></button>
-                <span class="d-vsep"></span>
-                <button class="d-btn" id="d-newfolder" aria-label="New folder"><svg viewBox="0 0 16 16"><path d="M2 5a1.5 1.5 0 0 1 1.5-1.5H6l1.5 1.5h5A1.5 1.5 0 0 1 14 6.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 11.5zM8 7.5v3M6.5 9h3"/></svg></button>
-                <span class="d-btn" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2 5a1.5 1.5 0 0 1 1.5-1.5H6l1.5 1.5h5A1.5 1.5 0 0 1 14 6.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 11.5z"/></svg>Droidwire</span>
-                <span class="d-grow"></span>
-                <label class="d-search"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="M10.5 10.5L14 14"/></svg><input id="d-q" type="text" placeholder="Search" aria-label="Search this folder" autocomplete="off" spellcheck="false"></label>
-              </div>
-              <div class="d-content" id="d-content">
-                <div class="d-head" id="d-head"><span data-s="name">Name</span><span class="r" data-s="size">Size</span><span data-s="date">Date Modified</span><span>Kind</span></div>
-                <div class="d-files" id="d-files"></div>
-              </div>
-            </div>
-            <aside class="d-prev" id="d-prev" aria-label="Preview"></aside>
-            <div class="d-off" id="d-off"><svg viewBox="0 0 48 48"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M21 38h6"/></svg><h3>No phone connected</h3><p>Plug in your Android phone with a USB cable, or pair over Wi-Fi.</p><button id="d-reconnect">Connect</button></div>
-          </div>
-          <div class="d-tr" id="d-tr" aria-live="polite"></div>
-          <div class="d-crumb" id="d-crumb"></div>
-          <div class="d-status"><span id="d-count"></span><span class="d-grow"></span><span class="d-x" id="d-xfer"></span><i class="d-store"></i><span>45 GB free of 110 GB</span></div>
-          <div class="d-menu" id="d-menu"></div>
-          <div class="d-modal" id="d-modal"></div>
-          <div class="d-toast" id="d-toast" role="status"></div>
-          <div class="d-cap" id="d-cap" aria-hidden="true"></div>
-          <div class="d-key" id="d-key" aria-hidden="true"></div>
-          <div class="d-edit" id="d-edit"><div class="d-etitle"><div class="d-lights"><i></i><i></i><i></i></div><span id="d-edit-title">Notes.txt</span><span class="d-grow"></span><em>Opened in your Mac app</em><button id="d-edit-close" aria-label="Close editor">&times;</button></div><textarea id="d-edit-text" spellcheck="false" aria-label="File editor"></textarea><div class="d-efoot"><span>Save with <kbd>⌘</kbd> <kbd>S</kbd> and it goes back to the phone</span><button id="d-edit-save">Save</button></div></div>
-          <div class="d-cursor" id="d-cursor" aria-hidden="true"><svg viewBox="0 0 22 22"><path d="M3 2 3 17 7.2 13.2 10 19.5 12.6 18.4 9.9 12.2 15.5 12Z" fill="#111" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg><div class="d-ghost" id="d-ghost"></div></div>
+    <p class="fine">Free and open source</p>
+  </header>
+  <div class="show">
+    <div class="stage" id="stage">
+      <div class="handset" aria-hidden="true"><div class="glass">
+          <div class="scr x-desktop dark on" data-scr="desktop"><p class="when-now"><b class="clk">9:41</b><span class="day">Wednesday, December 30</span></p><div class="dock"><svg class="ai" viewBox="0 0 48 48"><use href="#a-messages"/></svg><svg class="ai" viewBox="0 0 48 48"><use href="#a-photos"/></svg><svg class="ai" viewBox="0 0 48 48"><use href="#a-music"/></svg><svg class="ai" viewBox="0 0 48 48"><use href="#a-calendar"/></svg></div></div>
+          <div class="scr x-photos" data-scr="photos"><h5>Photos</h5><div class="grid"><img src="demo/t/c34.jpg" alt="" width="200" height="200"><img src="demo/t/i44.jpg" alt="" width="200" height="200"><img src="demo/t/c36.jpg" alt="" width="200" height="200"><img src="demo/t/c32.jpg" alt="" width="200" height="200"><img src="demo/t/c26.jpg" alt="" width="200" height="200"><img src="demo/t/i43.jpg" alt="" width="200" height="200"><img src="demo/t/c35.jpg" alt="" width="200" height="200"><img src="demo/t/c29.jpg" alt="" width="200" height="200"><img src="demo/t/c05.jpg" alt="" width="200" height="200"><img src="demo/t/c38.jpg" alt="" width="200" height="200"></div></div>
+          <div class="scr x-files" data-scr="files"><h5>Files</h5><p><svg viewBox="0 0 24 20"><path fill="#2f86c9" d="M1 3.5A2.5 2.5 0 0 1 3.500 1h5.200l2.400 2.500h9.400A2.500 2.500 0 0 1 23 6v3H1z"/><path fill="#5db4ef" d="M1 7h22v9.500a2.500 2.500 0 0 1-2.500 2.500h-17A2.500 2.500 0 0 1 1 16.500z"/></svg><b>DCIM</b><span>36 GB</span></p><p><svg viewBox="0 0 24 20"><path fill="#2f86c9" d="M1 3.5A2.5 2.5 0 0 1 3.500 1h5.200l2.400 2.500h9.400A2.500 2.500 0 0 1 23 6v3H1z"/><path fill="#5db4ef" d="M1 7h22v9.500a2.500 2.500 0 0 1-2.500 2.500h-17A2.500 2.500 0 0 1 1 16.500z"/></svg><b>Documents</b><span>580 KB</span></p><p><svg viewBox="0 0 24 20"><path fill="#2f86c9" d="M1 3.5A2.5 2.5 0 0 1 3.500 1h5.200l2.400 2.500h9.400A2.500 2.500 0 0 1 23 6v3H1z"/><path fill="#5db4ef" d="M1 7h22v9.500a2.500 2.500 0 0 1-2.500 2.500h-17A2.500 2.500 0 0 1 1 16.500z"/></svg><b>Download</b><span>5.7 GB</span></p><p><svg viewBox="0 0 24 20"><path fill="#2f86c9" d="M1 3.5A2.5 2.5 0 0 1 3.500 1h5.200l2.400 2.500h9.400A2.500 2.500 0 0 1 23 6v3H1z"/><path fill="#5db4ef" d="M1 7h22v9.500a2.500 2.500 0 0 1-2.500 2.500h-17A2.500 2.500 0 0 1 1 16.500z"/></svg><b>Movies</b><span>8.8 GB</span></p><p><svg viewBox="0 0 24 20"><path fill="#2f86c9" d="M1 3.5A2.5 2.5 0 0 1 3.500 1h5.200l2.400 2.500h9.400A2.500 2.500 0 0 1 23 6v3H1z"/><path fill="#5db4ef" d="M1 7h22v9.500a2.500 2.500 0 0 1-2.500 2.500h-17A2.500 2.500 0 0 1 1 16.500z"/></svg><b>Music</b><span>4.4 GB</span></p><p><svg viewBox="0 0 24 20"><path fill="#2f86c9" d="M1 3.5A2.5 2.5 0 0 1 3.500 1h5.200l2.400 2.500h9.400A2.500 2.500 0 0 1 23 6v3H1z"/><path fill="#5db4ef" d="M1 7h22v9.500a2.500 2.500 0 0 1-2.500 2.500h-17A2.500 2.500 0 0 1 1 16.500z"/></svg><b>Pictures</b><span>2.0 GB</span></p><p><svg viewBox="0 0 24 20"><path fill="#2f86c9" d="M1 3.5A2.5 2.5 0 0 1 3.500 1h5.200l2.400 2.500h9.400A2.500 2.500 0 0 1 23 6v3H1z"/><path fill="#5db4ef" d="M1 7h22v9.500a2.500 2.500 0 0 1-2.500 2.500h-17A2.500 2.500 0 0 1 1 16.500z"/></svg><b>Recordings</b><span>77 MB</span></p></div>
+          <div class="scr x-storage" data-scr="storage"><h5>Storage</h5><p class="sum"><b>85</b> GB<span>used of 119 GB</span></p><div class="bar"><i class="p"></i><i class="d"></i><i class="o"></i><i class="a"></i></div><p><i class="p"></i>Photos and videos<span>46 GB</span></p><p><i class="d"></i>Downloads<span>5.7 GB</span></p><p><i class="o"></i>Other files<span>4.4 GB</span></p><p><i class="a"></i>Apps and system<span>29 GB</span></p></div>
+          <div class="scr x-notices dark" data-scr="notices"><p class="when-now"><b class="clk">9:41</b><span class="day">Wednesday, December 30</span></p><div class="note"><svg class="ai" viewBox="0 0 48 48"><use href="#a-messages"/></svg><b>Maya</b><span>Train gets in at 18:40. Meet at the north exit?</span></div><div class="note"><svg class="ai" viewBox="0 0 48 48"><use href="#a-calendar"/></svg><b>Dentist</b><span>Tomorrow, 09:30</span></div><div class="note"><svg class="ai" viewBox="0 0 48 48"><use href="#a-notes"/></svg><b>Shared list</b><span>Two items were added to Groceries</span></div></div>
+          <div class="scr x-calls dark" data-scr="calls"><span class="face">M</span><b>Maya</b><span>Calling</span><span class="end"><svg class="ic"><use href="#i-phone"/></svg></span></div>
+          <div class="status"><span class="clk">9:41</span><i></i><span>88%</span></div><i class="pill"></i>
+      </div><img class="frame" src="suite/phone.webp" alt="" width="520" height="1087"></div>
+      <div class="laptop"><div class="window" id="window">
+        <div class="shot desk on" data-shot="desktop" id="desk" role="group" aria-label="The phone's desktop, as a demo you can use">
+          <div class="pw w-messages" data-app="messages"><div class="tb" tabindex="0" role="group" aria-label="Messages window. Move it with the arrow keys."><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-messages"/></svg><b>Messages</b><button type="button" data-do="min" aria-label="Minimise Messages"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9"/></svg></button><button type="button" data-do="max" aria-label="Maximise Messages"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5h9v9h-9z"/></svg></button><button type="button" data-do="close" aria-label="Close Messages"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg></button></div><div class="app-b"><div class="hd"><i>M</i><b>Maya</b></div><div class="chat"><p>Train gets in at 18:40</p><p class="me">I'll be at the north exit</p><p>Bring the big umbrella</p><p class="me">Already in the bag</p></div><div class="type">Text message</div></div></div>
+          <div class="pw w-photos" data-app="photos"><div class="tb" tabindex="0" role="group" aria-label="Photos window. Move it with the arrow keys."><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-photos"/></svg><b>Photos</b><button type="button" data-do="min" aria-label="Minimise Photos"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9"/></svg></button><button type="button" data-do="max" aria-label="Maximise Photos"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5h9v9h-9z"/></svg></button><button type="button" data-do="close" aria-label="Close Photos"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg></button></div><div class="app-b"><div class="hd"><b>Photos</b></div><small>Today</small><div class="gal"><img src="demo/t/i44.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c36.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c32.jpg" alt="" width="200" height="200" draggable="false"></div><small>Last week</small><div class="gal"><img src="demo/t/c38.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/i45.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c30.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c34.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c26.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c35.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c29.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c05.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c14.jpg" alt="" width="200" height="200" draggable="false"></div></div></div>
+          <div class="pw w-music" data-app="music"><div class="tb" tabindex="0" role="group" aria-label="Music window. Move it with the arrow keys."><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-music"/></svg><b>Music</b><button type="button" data-do="min" aria-label="Minimise Music"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9"/></svg></button><button type="button" data-do="max" aria-label="Maximise Music"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5h9v9h-9z"/></svg></button><button type="button" data-do="close" aria-label="Close Music"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg></button></div><div class="app-b"><div class="mus"><img src="demo/t/c23.jpg" alt="" width="200" height="200" draggable="false"><b>Side B</b><small>The Long Way Round</small><span class="track"><i></i></span><span class="keys"><svg class="ic " aria-hidden="true"><use href="#i-prev"/></svg><svg class="ic " aria-hidden="true"><use href="#i-play"/></svg><svg class="ic " aria-hidden="true"><use href="#i-next"/></svg></span></div></div></div>
+          <div class="pw w-calendar off" data-app="calendar"><div class="tb" tabindex="0" role="group" aria-label="Calendar window. Move it with the arrow keys."><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-calendar"/></svg><b>Calendar</b><button type="button" data-do="min" aria-label="Minimise Calendar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9"/></svg></button><button type="button" data-do="max" aria-label="Maximise Calendar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5h9v9h-9z"/></svg></button><button type="button" data-do="close" aria-label="Close Calendar"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg></button></div><div class="app-b"><div class="hd"><b>December</b></div><div class="cal"><small>M</small><small>T</small><small>W</small><small>T</small><small>F</small><small>S</small><small>S</small><span></span><span>1</span><span>2</span><span>3</span><span class="ev">4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span class="ev">12</span><span>13</span><span>14</span><span>15</span><span>16</span><span class="ev">17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span class="ev">23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span class="now">30</span><span>31</span></div><div class="evt"><b>Dentist</b>Tomorrow, 09:30</div></div></div>
+          <div class="pw w-notes off" data-app="notes"><div class="tb" tabindex="0" role="group" aria-label="Notes window. Move it with the arrow keys."><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-notes"/></svg><b>Notes</b><button type="button" data-do="min" aria-label="Minimise Notes"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9"/></svg></button><button type="button" data-do="max" aria-label="Maximise Notes"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5h9v9h-9z"/></svg></button><button type="button" data-do="close" aria-label="Close Notes"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg></button></div><div class="app-b"><div class="hd"><b>Notes</b></div><div class="nts"><p><b>Packing list</b>Tent, stove, big umbrella</p><p><b>Groceries</b>Oats, lemons, coffee</p><p><b>Books to return</b>Two by Friday</p></div></div></div>
+          <div class="pw w-maps off" data-app="maps"><div class="tb" tabindex="0" role="group" aria-label="Maps window. Move it with the arrow keys."><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-maps"/></svg><b>Maps</b><button type="button" data-do="min" aria-label="Minimise Maps"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 6h9"/></svg></button><button type="button" data-do="max" aria-label="Maximise Maps"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5h9v9h-9z"/></svg></button><button type="button" data-do="close" aria-label="Close Maps"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg></button></div><div class="app-b"><div class="map"><svg viewBox="0 0 200 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="240" fill="#eaf0e6"/><path d="M-10 170c60-30 70 30 120 0s60-10 100-40v120H-10z" fill="#a9d6ee"/><path d="M20 20h54v46H20zM120 92h60v44h-60z" fill="#c5e6bb"/><g fill="none" stroke="#fff" stroke-width="9"><path d="M-10 90h220M96-10v260M-10 10l220 140"/></g><path d="M20 90h76v62" fill="none" stroke="#2f6fe4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96" cy="152" r="7" fill="#e0533a" stroke="#fff" stroke-width="3"/></svg><p>North exit, 6 min walk</p></div></div></div>
+          <div class="launch" id="launch" hidden><input type="search" placeholder="Find an app" aria-label="Find an app"><div><button type="button" data-open="messages"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-messages"/></svg><span>Messages</span></button><button type="button" data-open="photos"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-photos"/></svg><span>Photos</span></button><button type="button" data-open="music"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-music"/></svg><span>Music</span></button><button type="button" data-open="calendar"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-calendar"/></svg><span>Calendar</span></button><button type="button" data-open="notes"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-notes"/></svg><span>Notes</span></button><button type="button" data-open="maps"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-maps"/></svg><span>Maps</span></button></div></div>
+          <div class="dbar"><button type="button" id="all" aria-label="All Apps" aria-expanded="false"><svg class="ic " aria-hidden="true"><use href="#i-apps"/></svg></button><button type="button" data-task="messages" class="run" aria-label="Messages"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-messages"/></svg><i></i></button><button type="button" data-task="photos" class="run" aria-label="Photos"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-photos"/></svg><i></i></button><button type="button" data-task="music" class="run" aria-label="Music"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-music"/></svg><i></i></button><button type="button" data-task="calendar" class="" aria-label="Calendar"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-calendar"/></svg><i></i></button><button type="button" data-task="notes" class="" aria-label="Notes"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-notes"/></svg><i></i></button><button type="button" data-task="maps" class="" aria-label="Maps"><svg class="ai" viewBox="0 0 48 48" aria-hidden="true"><use href="#a-maps"/></svg><i></i></button><span></span><button type="button" id="dback" aria-label="Back"><svg class="ic " aria-hidden="true"><use href="#i-back"/></svg></button><button type="button" id="dhome" aria-label="Show Desktop"><svg class="ic " aria-hidden="true"><use href="#i-desktop"/></svg></button><em>88%</em><em id="clock3">9:41</em></div>
         </div>
-      </div>
-      <div class="demo-ctl">
-        <div class="demo-chips" id="demo-chips" role="group" aria-label="Tour chapters"></div>
-        <button class="demo-btn" id="demo-tour" type="button">Replay from start</button>
-      </div>
-      <p class="demo-state" id="demo-state" aria-live="polite"></p>
-      <p class="demo-note">A working replica of the app with sample files and stock photos, playing on a loop. Click to take over. Nothing here touches a real phone.</p>
+        <img class="shot s-calls" data-shot="calls" src="suite/calls.webp" alt="Calls page: contacts of the phone, with a button to call each" width="2240" height="1400" loading="lazy" aria-hidden="true">
+        <img class="shot s-files" data-shot="files" src="suite/files.webp" alt="Files page: the folders of the phone in a list" width="2240" height="1400" loading="lazy" aria-hidden="true">
+        <img class="shot s-photos" data-shot="photos" src="suite/photos.webp" alt="Photos page: pictures by month, with a mark on those that are not on the Mac" width="2240" height="1400" loading="lazy" aria-hidden="true">
+        <img class="shot s-notices" data-shot="notices" src="suite/notices.webp" alt="The notifications of the phone in a menu" width="2240" height="1400" loading="lazy" aria-hidden="true">
+        <img class="shot s-storage" data-shot="storage" src="suite/storage.webp" alt="Storage page: large files, with only those selectable that have a copy on this Mac" width="2240" height="1400" loading="lazy" aria-hidden="true">
+      </div><img class="frame" src="suite/laptop.webp" alt="" width="1536" height="909"></div>
+      <svg class="wire" id="wire" aria-hidden="true"><defs><linearGradient id="metal"><stop offset="0" stop-color="#8d9893"/><stop offset=".35" stop-color="#f4f7f5"/><stop offset="1" stop-color="#7f8a85"/></linearGradient><linearGradient id="boot"><stop offset="0" stop-color="#c3ccc7"/><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#b4beb8"/></linearGradient></defs><g class="cable"><path class="c-shade"/><path class="c-edge"/><path class="w-core"/><path class="c-light"/><g class="p-a"><rect x="-3.5" y="-3" width="7" height="6" fill="url(#metal)"/><rect x="-5" y="2" width="10" height="15" rx="2.5" fill="url(#boot)"/><rect x="-3" y="16" width="6" height="6" rx="2" fill="url(#boot)"/></g><g class="p-b"><rect x="-3.5" y="-3" width="7" height="6" fill="url(#metal)"/><rect x="-5" y="2" width="10" height="15" rx="2.5" fill="url(#boot)"/><rect x="-3" y="16" width="6" height="6" rx="2" fill="url(#boot)"/></g><circle class="packet" r="4.5"/></g><g class="waves"><path d="M4-9a13 13 0 0 1 0 18"/><path d="M12-17a24 24 0 0 1 0 34"/><path d="M20-25a35 35 0 0 1 0 50"/></g></svg>
     </div>
-
-    <div class="promises">
-      <div><b>Free</b>No paid tier, no ads</div>
-      <div><b>No sign-up</b>No account, no email</div>
-      <div><b>No data collected</b>No analytics, no telemetry</div>
-      <div><b>Open source</b>MIT licensed</div>
-    </div>
+    <div class="under"><div class="link" role="group" aria-label="Connection in the picture"><button type="button" data-link="usb" aria-pressed="true">USB cable</button><button type="button" data-link="wifi" aria-pressed="false">Wi-Fi</button></div>
+    <p>The desktop is a demo you can use. The other pages are real screens with sample data.</p></div>
   </div>
-</header>
-
-<section id="connect">
-  <div class="wrap">
-    <div class="sec-head center rv">
-      <span class="label">Three ways to connect</span>
-      <h2>One app. <span>Three connections.</span></h2>
-      <p>Pick USB for everything, Wi-Fi to cut the cable, and note that MTP is deferred and not part of this beta.</p>
-    </div>
-
-    <div class="xp rv" id="xp">
-      <div class="xp-tabs" role="tablist" aria-label="Connection mode">
-        <button class="xp-tab on" role="tab" aria-selected="true" data-m="usb"><span class="k">01 &middot; Recommended</span><b>USB</b><span class="s">ADB over the cable</span><i class="pg"></i></button>
-        <button class="xp-tab" role="tab" aria-selected="false" data-m="wifi"><span class="k">02 &middot; Android 11+</span><b>Wi-Fi</b><span class="s">Wireless debugging</span><i class="pg"></i></button>
-        <button class="xp-tab" role="tab" aria-selected="false" data-m="mtp"><span class="k">03 &middot; Deferred</span><b>MTP</b><span class="s">Not in this release</span><i class="pg"></i></button>
-      </div>
-      <div class="xp-stage">
-        <svg viewBox="0 0 900 280" role="img" aria-label="Animated diagram of the phone connected to the Mac" id="xp-svg">
-          <g>
-            <rect class="dev-line" x="40" y="60" width="84" height="164" rx="14"/>
-            <rect class="dev-scr" x="48" y="76" width="68" height="124" rx="6"/>
-            <circle cx="82" cy="66" r="2.5" fill="#c9ccc5"/>
-            <text id="phone-lbl" x="82" y="252" text-anchor="middle">USB debugging</text>
-            <g transform="translate(740 70)">
-              <rect class="dev-line" x="0" y="0" width="136" height="96" rx="8"/>
-              <rect class="dev-scr" x="7" y="7" width="122" height="82" rx="3"/>
-              <circle cx="20" cy="19" r="3.5" fill="#00c443"/>
-              <rect x="30" y="16" width="52" height="6" rx="3" fill="#d9d9d2"/>
-              <rect x="16" y="36" width="96" height="6" rx="3" fill="#e8e8e3"/><rect x="16" y="50" width="80" height="6" rx="3" fill="#e8e8e3"/><rect x="16" y="64" width="88" height="6" rx="3" fill="#e8e8e3"/>
-              <path d="M-14 104h164l-10 14H-4z" class="dev-line"/>
-            </g>
-            <text x="808" y="252" text-anchor="middle">Mac</text>
-          </g>
-          <g class="g-mode on" data-m="usb">
-            <path class="base" d="M124 142H740"/>
-            <rect x="124" y="136" width="16" height="12" rx="3" fill="#d9d9d2"/><rect x="724" y="136" width="16" height="12" rx="3" fill="#d9d9d2"/>
-            <circle r="5" fill="#00c443"><animateMotion dur="1.8s" repeatCount="indefinite" path="M140 142H724"/></circle>
-            <circle r="5" fill="#00c443"><animateMotion dur="1.8s" begin="0.6s" repeatCount="indefinite" path="M140 142H724"/></circle>
-            <circle r="5" fill="#00c443"><animateMotion dur="1.8s" begin="1.2s" repeatCount="indefinite" path="M140 142H724"/></circle>
-            <circle r="4" fill="#7be8a1"><animateMotion dur="2.4s" begin="0.3s" repeatCount="indefinite" path="M724 142H140"/></circle>
-            <circle r="4" fill="#7be8a1"><animateMotion dur="2.4s" begin="1.5s" repeatCount="indefinite" path="M724 142H140"/></circle>
-            <text class="lbl" x="432" y="120" text-anchor="middle">USB cable &middot; adb pull and adb push</text>
-            <text x="432" y="172" text-anchor="middle">full USB bandwidth</text>
-          </g>
-          <g class="g-mode" data-m="wifi">
-            <path class="base dash-flow" d="M124 150C300 20 580 20 740 150"/>
-            <circle class="wv" cx="450" cy="92" r="46"/><circle class="wv" cx="450" cy="92" r="46"/><circle class="wv" cx="450" cy="92" r="46"/>
-            <circle cx="450" cy="92" r="7" fill="#fff" stroke="#00c443" stroke-width="2"/>
-            <circle r="5" fill="#00c443"><animateMotion dur="2.6s" repeatCount="indefinite" path="M124 150C300 20 580 20 740 150"/></circle>
-            <circle r="5" fill="#00c443"><animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" path="M124 150C300 20 580 20 740 150"/></circle>
-            <circle r="4" fill="#7be8a1"><animateMotion dur="3.2s" begin="0.7s" repeatCount="indefinite" path="M740 150C580 20 300 20 124 150"/></circle>
-            <text class="lbl" x="450" y="196" text-anchor="middle">same Wi-Fi network &middot; pair once with a QR code</text>
-          </g>
-          <g class="g-mode" data-m="mtp">
-            <path class="base" d="M124 142H740" stroke-dasharray="4 8"/>
-            <g transform="translate(180 106)"><rect x="0" y="0" width="176" height="28" rx="14" fill="#fff" stroke="#d9d9d2"/><text x="16" y="18" font-size="11">File transfer</text><rect class="sw-bg" x="128" y="7" width="34" height="14" rx="7" fill="#d9d9d2"/><circle class="sw-knob" cx="135" cy="14" r="5" fill="#fff"/></g>
-            <circle r="5" fill="#00c443"><animateMotion dur="3s" repeatCount="indefinite" path="M124 142H740"/></circle>
-            <circle r="5" fill="#00c443"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M740 142H124"/></circle>
-            <text class="lbl" x="432" y="196" text-anchor="middle">MTP &middot; deferred, not in this release</text>
-          </g>
-        </svg>
-      </div>
-      <div class="xp-info">
-        <div class="xp-steps" id="xp-steps"></div>
-        <div class="xp-meta" id="xp-meta"></div>
-      </div>
-    </div>
-
-    <div class="caps-h rv">
-      <div><span class="label">Everything you can do</span><h3>All the things Droidwire does.</h3></div>
-      <div class="caps-count" id="caps-count" aria-live="polite"></div>
-    </div>
-    <div class="caps rv" id="caps">
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><div><b>Browse and search</b><span>Breadcrumbs, list and grid, sorting, filters and recursive search.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18M3 9V6a1 1 0 0 1 1-1h6l2 4M3 9v9a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/></svg><div><b>Tabs and bookmarks</b><span>Pin folders and keep several locations open at once.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4-4 4 4 4-4M5 20h14"/></svg><div><b>Download queue</b><span>Per-file progress and speed. Pause, resume, reorder, cancel.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5m-4 4 4-4 4 4M5 20h14"/></svg><div><b>Upload</b><span>Drag from Finder or the menu bar, or use the file picker.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l-3 3 3 3M9 5l3-3 3 3M15 19l-3 3-3-3M19 9l3 3-3 3M2 12h20M12 2v20"/></svg><div><b>Drag out</b><span>Drag files from Droidwire straight into Finder or another app.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg><div><b>Rename, delete, new folder</b><span>Every delete asks for confirmation first.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9h10v11H9zM5 15V4h10"/></svg><div><b>Copy, cut, paste</b><span>Move things between folders on the phone.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg><div><b>Open and edit</b><span>Edit in a Mac app. Saves go back to the phone automatically.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg><div><b>Previews</b><span>Images including HEIC, PDF, audio, text and video poster frames.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v4H3zM7 13h10v6H7z"/></svg><div><b>Menu bar drop target</b><span>Quick uploads to the phone's Download folder.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM12 4v7m-2 0h4"/></svg><div><b>Folder as .zip</b><span>Download a whole folder as one archive.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17L17 3l4 4L7 21zM8 12l2 2M11 9l2 2"/></svg><div><b>Folder sizes</b><span>See what each folder weighs before you move it.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v10H3zM7 12h.01M11 12h6"/></svg><div><b>Storage details</b><span>Used and free space on the phone.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><div><b>Storage analyzer</b><span>Find what is taking up the space.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h15v8H3zM21 11v2M6 11v2"/></svg><div><b>Battery and device info</b><span>Model, Android version, battery health.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg><div><b>Installed apps and APK export</b><span>Browse installed apps and export their APKs.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-8M5 10h14a7 7 0 0 0-14 0zM9 6L7.5 4M15 6l1.5-2"/></svg><div><b>Install APKs</b><span>Install an APK straight from the file browser.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-<div class="cap" data-g="b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zM11 18h2"/></svg><div><b>Multiple phones</b><span>Device switcher and per-device eject.</span><em>Needs USB or Wi-Fi mode</em></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="features" class="tight">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="label">The app</span>
-      <h2>Feels like it belongs <span>on your Mac.</span></h2>
-      <p>Real screens from the real app. Nothing mocked up.</p>
-    </div>
-    <div class="bento">
-      <article class="tile s3 rv"><div class="crop browse"><img src="screens/app-camera.jpg" width="2400" height="1520" alt="Photo thumbnails in the Droidwire grid view." loading="lazy"></div><div class="tx"><h3>Browse like Finder.</h3><p>List or grid, with real thumbnails for images, PDFs and video. Tabs, bookmarks, sorting, filters and search.</p></div></article>
-      <article class="tile s3 rv"><div class="crop prev"><img src="screens/app-preview.png" width="2400" height="1520" alt="Image preview with file details in the side panel." loading="lazy"></div><div class="tx"><h3>Preview before you pull.</h3><p>See a photo, PDF page or text file and its details without downloading it first.</p></div></article>
-      <article class="tile s6 rv"><div class="crop xfer"><img src="screens/app-transfer.png" width="2400" height="1520" alt="Transfer bar showing a download with progress, speed and time left." loading="lazy"></div><div class="tx"><h3>Transfers you can see.</h3><p>Per-file progress, live speed and time left. Pause, resume, reorder or cancel from the queue, and get a notification when it is done.</p></div></article>
-      <article class="tile s2 rv"><div class="crop menu"><img src="screens/app-menu.png" width="2400" height="1520" alt="Right-click menu with Open and Edit, Download, Copy, Cut, Rename and Delete." loading="lazy"></div><div class="tx"><h3>Everything on right-click.</h3><p>Download, rename, copy, cut and delete. Deletes always ask first.</p></div></article>
-      <article class="tile s2 rv"><div class="flow" aria-hidden="true"><span class="node">phone</span><span class="wire"></span><span class="node">Mac app</span><span class="wire r"></span><span class="node">phone</span></div><div class="tx"><h3>Open. Edit. Save.</h3><p>Open a phone file in its Mac app. Save, and Droidwire sends the change back.</p></div></article>
-      <article class="tile s2 rv"><div class="flow" aria-hidden="true"><span class="node">Pixel 4a</span><span class="wire"></span><span class="node">Droidwire</span><span class="wire r"></span><span class="node">Menu bar</span></div><div class="tx"><h3>Within reach.</h3><p>Drop a file on the menu bar to send it to the phone's Download folder. Switch phones from the titlebar.</p></div></article>
-    </div>
-  </div>
-</section>
-
-<section id="privacy-sec" class="tight">
-  <div class="wrap privacy">
-    <div class="rv">
-      <span class="label">Privacy</span>
-      <h2>Free. No sign-up. <span>No data.</span></h2>
-      <p class="p">Droidwire never asks who you are. Your files travel directly over USB or your local Wi-Fi, and nothing about you or your phone is collected, stored or sent anywhere. This website sets no cookies and loads nothing from third parties.</p>
-      <a class="link" href="#privacy" data-open="privacy">Read the privacy details &rarr;</a>
-    </div>
-    <div class="term rv" id="term" aria-label="What Droidwire sends over the network">
-      <div class="tb"><i></i><i></i><i></i></div>
-      <div class="tl">
-        <div class="ln"><span class="k">price</span><span class="ok">free</span></div>
-        <div class="ln"><span class="k">accounts</span><span>none, no sign-up</span></div>
-        <div class="ln"><span class="k">personal data</span><span>none collected</span></div>
-        <div class="ln"><span class="k">analytics</span><span>none</span></div>
-        <div class="ln"><span class="k">file data</span><span class="ok">phone &harr; mac, direct</span></div>
-        <div class="ln"><span class="k">github api</span><span>1 optional update check</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="open-source" class="tight">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="label">Open source</span>
-      <h2>Read the code. <span>Build it yourself.</span></h2>
-      <p>Droidwire is MIT licensed and developed in the open. Audit it, fork it, send a fix.</p>
-    </div>
-    <div class="oss">
-      <div class="rv">
-        <div class="repo">
-          <div class="repo-h"><a href="https://github.com/ajithonmain/droidwire"><svg class="gh-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>ajithonmain/droidwire</a><span class="tag">MIT</span></div>
-          <div class="repo-stats"><div><b>MIT</b><span>License</span></div><div><b>TypeScript</b><span>Strict mode</span></div><div><b>Electron</b><span>+ React</span></div></div>
-          <div class="repo-links">
-            <a href="https://github.com/ajithonmain/droidwire">Source code <span>&rarr;</span></a>
-            <a href="https://github.com/ajithonmain/droidwire/blob/main/CONTRIBUTING.md">Contributing <span>&rarr;</span></a>
-            <a href="https://github.com/ajithonmain/droidwire/issues">Issues <span>&rarr;</span></a>
-            <a href="https://github.com/ajithonmain/droidwire/blob/main/SECURITY.md">Security policy <span>&rarr;</span></a>
-            <a href="https://github.com/ajithonmain/droidwire/blob/main/CHANGELOG.md">Changelog <span>&rarr;</span></a>
-            <a href="https://github.com/ajithonmain/droidwire/blob/main/docs/LICENSING.md">Licensing <span>&rarr;</span></a>
-          </div>
-        </div>
-        <div class="build">
-          <div class="bh"><span>Build from source</span><button class="copy" data-copy="build-cmd" aria-label="Copy build commands">Copy</button></div>
-<pre id="build-cmd">git clone https://github.com/ajithonmain/droidwire.git
-cd droidwire
-node scripts/bootstrap.mjs
-npm run verify
-npm run desktop:dev</pre>
-        </div>
-      </div>
-      <div class="rv">
-        <ul class="facts-l">
-          <li><b>Own the toolchain</b><span>adb is built from AOSP source (Apache-2.0) with pinned, checksum-verified sources. Google's prebuilt platform-tools are not redistributed.</span></li>
-          <li><b>Hardened renderer</b><span>The UI never touches Node, adb or your files directly. Context isolation on, sandboxed, one typed bridge.</span></li>
-          <li><b>Hostile paths handled</b><span>Remote file names are quoted and validated, so odd names cannot run commands on the phone.</span></li>
-          <li><b>Tested</b><span>Unit tests, package checks and a packaged-app smoke test run before every build.</span></li>
-          <li><b>No lock-in</b><span>Plain files on your phone, plain files on your Mac. Nothing to export.</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="sec-head rv releases-h"><span class="label">Release notes</span></div>
-    <div class="rel rv">
-      <div class="rel-row"><div class="v">1.4.1<small>Beta prerelease</small></div><ul>
-        <li><strong>Beta releases can now be discovered by the update check.</strong> It reads the release list, so a prerelease newer than your version is announced, and Download opens that release.</li>
-        <li><strong>Same app as 1.4.0:</strong> USB and Wi-Fi, bundled adb, no MTP, Apple Silicon only, unsigned. Copies of 1.4.0 and 1.3.0 do not get this fix; use the download button.</li>
-      </ul></div>
-      <div class="rel-row"><div class="v">1.4.0<small>Self-contained build</small></div><ul>
-        <li><strong>Nothing else to install.</strong> adb and the video-thumbnail helper are bundled. MTP is deferred and not included.</li>
-        <li><strong>Setup guidance in the app</strong> for USB and Wi-Fi, including unauthorized and offline phones.</li>
-        <li><strong>Really macOS 12+.</strong> All native code is compiled for macOS 12.0 and verified at packaging time.</li>
-      </ul></div>
-      <div class="rel-row"><div class="v">1.3.0<small>7 Oct 2026</small></div><ul>
-        <li><strong>First open-source release</strong> under the MIT License.</li>
-        <li><strong>Sign-up removed.</strong> The email prompt and remote messages are gone; the app collects no personal information.</li>
-        <li><strong>Safer folder downloads.</strong> Remote folder names are now quoted when zipping on the phone.</li>
-      </ul></div>
-    </div>
-  </div>
-</section>
-
-<section id="install" class="tight">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="label">Install</span>
-      <h2>Five steps. <span>About two minutes.</span></h2>
-      <p>Steps 3 to 5 are needed once, because these builds are not signed or notarized with an Apple certificate yet.</p>
-    </div>
-    <div class="steps">
-      <div class="step rv"><div><h3>Download the .dmg</h3><p>Grab <code>Droidwire-1.4.1-arm64.dmg</code> from the download button (a beta prerelease; the unsigned app needs the quarantine step below). By installing, you accept the <a href="#terms" data-open="terms">terms of use</a>. Short version: it is free, provided as-is, and you should keep backups of anything irreplaceable.</p></div></div>
-      <div class="step rv"><div><h3>Drag Droidwire into Applications</h3><p>Open the downloaded .dmg and drag the Droidwire icon onto the Applications folder. You can then eject the .dmg.</p></div></div>
-      <div class="step rv"><div><h3>Open the app once. macOS will block it. Click Cancel.</h3><p>Open Droidwire from Applications. macOS shows an alert, usually <em>"Droidwire is damaged and can't be opened"</em>. The app is not damaged; macOS says this about any app that isn't signed with an Apple certificate. <strong>Click Cancel</strong> (do not click "Move to Trash") and go to the next step.</p></div></div>
-      <div class="step rv"><div><h3>Run one command in Terminal</h3><p>Open <strong>Terminal</strong> (press <code>Cmd + Space</code>, type "Terminal", press Enter). Paste this command and press Enter:</p>
-        <div class="cmd"><code id="xattr-cmd">xattr -dr com.apple.quarantine /Applications/Droidwire.app</code><button class="copy" data-copy="xattr-cmd" aria-label="Copy command">Copy</button></div>
-        <p>What it does: macOS tags every downloaded file with a "quarantine" flag, and that flag is what triggers the "damaged" alert on unsigned apps. This command removes the flag from the Droidwire app only. It changes nothing else on your Mac and prints nothing when it succeeds.</p></div></div>
-      <div class="step rv"><div><h3>Reopen Droidwire</h3><p>Open Droidwire again from <strong>Applications</strong> (or Launchpad or Spotlight). It now opens normally and stays that way. You never repeat steps 3 to 5.</p><p>Plug in your phone (or use Wi-Fi) and the built-in setup walks you through connecting it. There is nothing to sign up for.</p></div></div>
-    </div>
-    <div class="note rv"><strong>Found a bug?</strong> Grab the log via <strong>Droidwire menu &gt; Show Logs in Finder</strong> and open an issue on <a href="https://github.com/ajithonmain/droidwire/issues">GitHub</a> with the log attached. Every report makes the app better.</div>
-  </div>
-</section>
-
-<section id="faq" class="tight">
-  <div class="wrap">
-    <div class="sec-head center rv"><span class="label">FAQ</span><h2>Questions, <span>answered.</span></h2></div>
-    <div class="faq rv">
-      <details><summary>Is Droidwire really free?</summary><p>Yes. It is free to download and use, with no paid tier, no ads and no account. The source code is released under the MIT License.</p></details>
-      <details><summary>Do I need to sign up or give any data?</summary><p>No. There is no account, no sign-up and no email prompt. The app collects no personal data, no analytics and no crash reports. The only request it makes on its own is an optional check of GitHub for a newer version, which you can switch off.</p></details>
-      <details><summary>Do I need to install anything on my phone?</summary><p>No. Droidwire uses Android's own built-in protocols: USB debugging or Wireless debugging. Nothing is installed on the phone, ever.</p></details>
-      <details><summary>Why does macOS say the app is damaged?</summary><p>Builds are not signed and notarized with an Apple Developer certificate yet, and macOS reacts that way to any unsigned downloaded app. <a href="#install">The install guide</a> shows the one-time fix. Prefer not to run an unsigned app? Build it from source and read the code first.</p></details>
-      <details><summary>How do I know it is safe?</summary><p>The code is public and MIT licensed, so you can read it or build it yourself. Files only move between your devices, and nothing is sent to a server. Note that USB debugging gives your Mac access to the phone, so turn it off when you do not need it.</p></details>
-      <details><summary>Which Macs and phones work?</summary><p>Apple Silicon Macs on macOS 12 Monterey or later. Intel Macs are not supported. Android 8.0 or later for USB mode, Android 11 or later for Wi-Fi mode. Hardware testing is limited to one phone and one Mac (see the compatibility table below), so <a href="https://github.com/ajithonmain/droidwire/issues">reports of what works are welcome</a>.</p></details>
-      <details><summary>What is the difference between USB and Wi-Fi? Where is MTP?</summary><p>USB and Wi-Fi both use ADB and unlock every feature, including device tools and APK handling. USB needs a cable; Wi-Fi needs Android 11 or later and a one-time pairing. MTP, a simpler mode that needs no USB debugging, is deferred: it is not part of this beta and is not in the app.</p></details>
-      <details><summary>Is there a Windows, Linux or iOS version?</summary><p>No, and none is planned. Droidwire is a Mac app for Android phones.</p></details>
-      <details><summary>How do I report a bug or contribute?</summary><p>Open an issue on <a href="https://github.com/ajithonmain/droidwire/issues">GitHub</a>, or read <a href="https://github.com/ajithonmain/droidwire/blob/main/CONTRIBUTING.md">the contributing guide</a> to send a fix.</p></details>
-    </div>
-
-    <div class="refs rv">
-      <details id="requirements"><summary>Requirements</summary><div class="body">
-        <p class="intro">What you need on each side of the cable.</p>
-        <table class="tbl">
-          <tr><td>Mac</td><td>Apple Silicon (M1 or newer), macOS 12 Monterey or later. Intel Macs are not supported</td></tr>
-          <tr><td>Android</td><td>Android 8.0+. USB mode needs USB Debugging, Wi-Fi mode needs Wireless debugging (Android 11+). Droidwire walks you through each</td></tr>
-          <tr><td>Nothing else to install</td><td>From version 1.4.0, adb and video thumbnails are built into the app. No Homebrew, Android SDK or extra downloads. Earlier builds needed adb installed separately</td></tr>
-          <tr><td>Phone-side app</td><td>None. Nothing to install on the phone, ever</td></tr>
-          <tr><td>Cable</td><td>Any USB data cable (or Wi-Fi with wireless ADB on Android 11+)</td></tr>
-          <tr><td>Tested phones</td><td>Verified by the maintainer on one setup only: a Pixel 4a running Android 13, with an Apple Silicon Mac on macOS 26. Other phones, other Android versions, older macOS versions and Intel Macs are untested, and the app is unsigned and not notarized. The screenshots on this page were taken on the Pixel 4a. <a href="https://github.com/ajithonmain/droidwire/issues">Reports of what works are welcome</a></td></tr>
-          <tr><td>Price</td><td>Free. No paid tier, no ads, no account</td></tr>
-        </table>
-      </div></details>
-      <details id="privacy"><summary>Privacy &amp; security</summary><div class="body">
-        <p class="intro">Files move directly between your devices. No account is needed and no personal data is collected.</p>
-        <table class="tbl">
-          <tr><td>Where files go</td><td>Directly between your Mac and your phone over USB or your local Wi-Fi network. No server, no cloud, no third party ever sees them</td></tr>
-          <tr><td>Accounts and sign-up</td><td>None. No account, login, password or email, and the app never asks for any personal information. (Earlier beta builds up to 1.2.1 asked for an email address once; that was removed in 1.3.0.)</td></tr>
-          <tr><td>Data collected</td><td>None. No analytics, no tracking, no telemetry, no crash reporting</td></tr>
-          <tr><td>Network use</td><td>No file data ever leaves the cable or Wi-Fi link to your phone. The app makes exactly one request on its own: on launch it asks GitHub's public API for the list of releases (first page, prereleases included) so it can tell you when a newer version exists. It sends no identifiers (GitHub sees your IP address, like any web request) and installs nothing. Turn it off under <strong>Droidwire menu &gt; Check for Updates Automatically</strong>, or check by hand with <strong>Check for Updates</strong>. That is the full list</td></tr>
-          <tr><td>This website</td><td>No cookies, no analytics, no tracking scripts, no third-party requests. Fonts and images are served from the site itself</td></tr>
-          <tr><td>Your phone</td><td>Nothing is installed on it. Droidwire talks over Android's own built-in protocol (ADB). Revoke access anytime: turn off USB Debugging or unplug the cable</td></tr>
-          <tr><td>Deleting files</td><td>Every delete asks for confirmation first. Nothing is removed silently</td></tr>
-          <tr><td>Logs</td><td>Kept only on your Mac, for debugging. Shared only if you attach them to a bug report yourself</td></tr>
-          <tr><td>Why the macOS warning?</td><td>Builds are not signed and notarized with an Apple Developer certificate yet. The "damaged" alert is macOS's blanket response to any unsigned app, not a judgment about this one. Droidwire never removes the flag for you</td></tr>
-        </table>
-      </div></details>
-      <details id="terms"><summary>Terms of use</summary><div class="body"><div class="terms">
-        <p>Last updated 7 October 2026. These terms replace the earlier beta terms.</p>
-        <h4>1. Free to use</h4><p>Droidwire is free to download and use, for personal and commercial purposes. There is no fee, no paid tier, no advertising, and no account, registration or personal information is required.</p>
-        <h4>2. License</h4><p>Droidwire's source code is released under the <a href="https://github.com/ajithonmain/droidwire/blob/main/LICENSE">MIT License</a>, which lets you use, copy, modify, merge, publish, distribute and sell copies, provided the copyright and license notice are kept. Bundled third-party components keep their own licenses, listed in the open-source licenses section below and shipped inside the app.</p>
-        <h4>3. No warranty</h4><p>Droidwire is provided <strong>"as is", without warranty of any kind</strong>, express or implied, including fitness for a particular purpose and non-infringement. You use it at your own risk. Keep backups of anything irreplaceable before large transfers or deletes.</p>
-        <h4>4. Limitation of liability</h4><p>To the fullest extent permitted by law, the author and contributors are not liable for any claim, damages or loss, including loss or corruption of data, arising from the use of Droidwire or from this website.</p>
-        <h4>5. Your data</h4><p>Droidwire collects no personal data and sends none to the author or to any third party. Files move only between your Mac and your phone. See the privacy section for the full list of network requests.</p>
-        <h4>6. Your responsibility</h4><p>Only connect devices you own or are authorized to access, and follow the laws that apply to you. USB debugging and Wireless debugging give your Mac access to the phone, so turn them off when you do not need them.</p>
-        <h4>7. Unsigned builds</h4><p>Release builds are not yet signed or notarized by Apple. Opening one means you choose to clear macOS's quarantine flag yourself. If you prefer not to, build from source.</p>
-        <h4>8. Trademarks</h4><p>Android is a trademark of Google LLC. Apple, Mac and macOS are trademarks of Apple Inc. Droidwire is an independent project and is not affiliated with, endorsed by or sponsored by Google or Apple. Photos in the screenshots on this page are stock photos from Unsplash.</p>
-        <h4>9. Changes</h4><p>These terms may change as Droidwire changes. The current version is always on this page, and past versions are in the repository history. Continuing to use Droidwire after a change means you accept the updated terms.</p>
-        <h4>10. Contact</h4><p>Questions or concerns: open an issue on <a href="https://github.com/ajithonmain/droidwire/issues">GitHub</a>.</p>
-      </div></div></details>
-      <details id="licenses"><summary>Open-source licenses</summary><div class="body">
-        <p class="intro">What is inside Droidwire, and under which licenses.</p>
-        <table class="tbl">
-          <tr><td>Droidwire</td><td>&copy; 2026 Ajith M Jose. MIT License</td></tr>
-          <tr><td>Open source inside</td><td>Electron (MIT), Android Debug Bridge / adb (Apache-2.0, built from AOSP source), libusb (LGPL-2.1), React (MIT), qrcode (MIT). Full notices ship in the app: <strong>Droidwire menu &gt; Licenses</strong></td></tr>
-          <tr><td>LGPL note</td><td>libusb is dynamically linked; you may substitute your own build of this library per the LGPL-2.1</td></tr>
-          <tr><td>Android robot</td><td>Reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License</td></tr>
-          <tr><td>This website</td><td>Set in Geist and Geist Mono (SIL Open Font License 1.1). Stock photos in the screenshots are from Unsplash</td></tr>
-        </table>
-      </div></details>
-    </div>
-  </div>
-</section>
-
-<div class="closing">
-  <div class="wrap">
-    <h2 class="rv">Your Android files, <span>ready for a bigger screen.</span></h2>
-    <div class="cta rv"><a class="btn" href="https://github.com/ajithonmain/droidwire/releases/tag/v1.4.1">Get Droidwire for Mac <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v9M4 7.5 8 11.5 12 7.5M3 14h10"/></svg></a><a class="btn ghost" href="https://github.com/ajithonmain/droidwire"><svg class="gh-ic" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.5 7.5 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Star on GitHub</a></div>
-    <p class="fine">Free. No sign-up. No data collected.</p>
+  <div class="story">
+    <section class="step" id="desktop" data-step="desktop"><h2>A desktop, run by your phone.</h2><p>Droidwire opens a second display on the phone and shows it here. Real windows, a taskbar and a launcher, with the apps and accounts you already have. The phone's own screen stays free.</p></section>
+    <section class="step" id="photos" data-step="photos"><h2>See which photos you haven't saved.</h2><p>Sorted by month and album. A cloud marks the ones that are not on this Mac, so you import just those.</p></section>
+    <section class="step" id="files" data-step="files"><h2>Drag files both ways.</h2><p>Between Finder and the phone, with a queue you can pause. Single files are compared by SHA-256 afterwards, where the phone can.</p></section>
+    <section class="step" id="storage" data-step="storage"><h2>Free up space without guessing.</h2><p>A large file can only go when its copy is on your Mac. Both are compared completely first. If they differ, it stays.</p></section>
+    <section class="step" id="notices" data-step="notices"><h2>Read notifications while you work.</h2><p>Shown in the window only and never saved. Off until you switch them on.</p></section>
+    <section class="step" id="calls" data-step="calls"><h2>Dial, answer and hang up.</h2><p>Find a contact on the Mac and call. You talk on the phone.</p></section>
   </div>
 </div>
+
+<section id="windows"><div class="wins">
+  <div class="say"><h2>Or give an app its own Mac window.</h2>
+  <p>Up to six phone apps, side by side with your Mac apps. Save where they stand and open the same set again.</p>
+  <div class="sets" role="group" aria-label="Saved layouts in the picture"><button type="button" data-set="trip" aria-pressed="true"><b>Trip</b><span>Maps, Messages</span></button><button type="button" data-set="work" aria-pressed="false"><b>Work</b><span>Calendar, Notes</span></button><button type="button" data-set="evening" aria-pressed="false"><b>Evening</b><span>Photos, Music</span></button></div></div>
+  <div><div class="mac" id="mac" data-set="trip" aria-hidden="true"><div class="mbar"><b>Editor</b><span>File</span><span>Edit</span><span>View</span><span class="clk">9:41</span></div>
+    <div class="mw m-doc"><div><i></i><i></i><i></i><b>Weekend away</b></div><div class="doc"><img src="demo/p/c38.jpg" alt="" width="720" height="480" loading="lazy"><h5>Weekend away</h5><p><b>Friday</b>Train at 18:40. Maya is at the north exit.</p><p><b>Saturday</b>Waterfall walk, then the coast road.</p><p><b>Sunday</b>Late breakfast. Home before dark.</p></div></div>
+    <div class="mw m-maps"><div><i></i><i></i><i></i><b>Maps</b></div><div class="app-b"><div class="map"><svg viewBox="0 0 200 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="240" fill="#eaf0e6"/><path d="M-10 170c60-30 70 30 120 0s60-10 100-40v120H-10z" fill="#a9d6ee"/><path d="M20 20h54v46H20zM120 92h60v44h-60z" fill="#c5e6bb"/><g fill="none" stroke="#fff" stroke-width="9"><path d="M-10 90h220M96-10v260M-10 10l220 140"/></g><path d="M20 90h76v62" fill="none" stroke="#2f6fe4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="96" cy="152" r="7" fill="#e0533a" stroke="#fff" stroke-width="3"/></svg><p>North exit, 6 min walk</p></div></div></div><div class="mw m-messages"><div><i></i><i></i><i></i><b>Messages</b></div><div class="app-b"><div class="hd"><i>M</i><b>Maya</b></div><div class="chat"><p>Train gets in at 18:40</p><p class="me">I'll be at the north exit</p><p>Bring the big umbrella</p><p class="me">Already in the bag</p></div><div class="type">Text message</div></div></div><div class="mw m-calendar"><div><i></i><i></i><i></i><b>Calendar</b></div><div class="app-b"><div class="hd"><b>December</b></div><div class="cal"><small>M</small><small>T</small><small>W</small><small>T</small><small>F</small><small>S</small><small>S</small><span></span><span>1</span><span>2</span><span>3</span><span class="ev">4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span class="ev">12</span><span>13</span><span>14</span><span>15</span><span>16</span><span class="ev">17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span class="ev">23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span class="now">30</span><span>31</span></div><div class="evt"><b>Dentist</b>Tomorrow, 09:30</div></div></div><div class="mw m-notes"><div><i></i><i></i><i></i><b>Notes</b></div><div class="app-b"><div class="hd"><b>Notes</b></div><div class="nts"><p><b>Packing list</b>Tent, stove, big umbrella</p><p><b>Groceries</b>Oats, lemons, coffee</p><p><b>Books to return</b>Two by Friday</p></div></div></div><div class="mw m-photos"><div><i></i><i></i><i></i><b>Photos</b></div><div class="app-b"><div class="hd"><b>Photos</b></div><small>Today</small><div class="gal"><img src="demo/t/i44.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c36.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c32.jpg" alt="" width="200" height="200" draggable="false"></div><small>Last week</small><div class="gal"><img src="demo/t/c38.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/i45.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c30.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c34.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c26.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c35.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c29.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c05.jpg" alt="" width="200" height="200" draggable="false"><img src="demo/t/c14.jpg" alt="" width="200" height="200" draggable="false"></div></div></div><div class="mw m-music"><div><i></i><i></i><i></i><b>Music</b></div><div class="app-b"><div class="mus"><img src="demo/t/c23.jpg" alt="" width="200" height="200" draggable="false"><b>Side B</b><small>The Long Way Round</small><span class="track"><i></i></span><span class="keys"><svg class="ic " aria-hidden="true"><use href="#i-prev"/></svg><svg class="ic " aria-hidden="true"><use href="#i-play"/></svg><svg class="ic " aria-hidden="true"><use href="#i-next"/></svg></span></div></div></div>
+  </div>
+  <p class="caption">Illustration. The desktop and app windows need Android 10 or later.</p></div>
+</div></section>
+
+<section id="more" class="wrap">
+  <h2>And everything around it.</h2>
+  <div class="plates">
+    <div class="plate p-mirror"><div><h3>Mirror</h3><p>See and control the phone's own screen in a window, with <a href="https://github.com/Genymobile/scrcpy">scrcpy</a> built in.</p></div><div class="mir" aria-hidden="true"><div class="tl"><i></i><i></i><i></i><b>edge 20 fusion</b></div><div class="face-of"><img src="demo/p/i44.jpg" alt="" width="720" height="480" loading="lazy"><div class="status"><span class="clk">9:41</span><s></s><span>88%</span></div><div class="clip"><b>Waterfall 4K</b><u><i></i></u><p><span>0:42</span><span>1:58</span></p></div><s class="pill"></s></div></div></div>
+    <div class="plate p-find"><div><h3>Find or Run</h3><p>Press <kbd>Command</kbd> <kbd>K</kbd> anywhere to find a file on the phone or run a command.</p></div><img class="ui" src="suite/find.webp" alt="Find or Run with the word photo typed in: two commands and three files" width="520" height="222" loading="lazy"></div>
+    <div class="plate p-clip"><div><h3>Clipboard</h3><p>Copy on one side, paste on the other. Text marked as secret stays where it is.</p></div><img class="ui" src="suite/clip.webp" alt="Clipboard menu with the text on the phone, two copy buttons and a switch to keep both in sync" width="307" height="221" loading="lazy"></div>
+    <div class="plate p-bar"><div><h3>Menu bar</h3><p>Drop a file and it lands in the phone's Download folder. Play, pause and skip the phone's music too.</p></div><img class="ui" src="suite/menubar.webp" alt="Menu bar panel with the music that is playing and a place to drop files" width="320" height="380" loading="lazy"></div>
+  </div>
+  <dl>
+    <div><dt>Apps</dt><dd>See what is installed with real names and icons. Open an app, install an APK or export one.</dd></div><div><dt>Open and edit</dt><dd>Open a phone file in its Mac app. Each time you save, it goes back to the phone.</dd></div><div><dt>Automatic import</dt><dd>New photos copy over whenever the phone connects. Off until you switch it on.</dd></div><div><dt>WhatsApp files</dt><dd>Media, documents and audio from chats, in one place next to your photos.</dd></div><div><dt>Trash</dt><dd>Deleted files wait on the phone until you empty the trash, so you can put them back.</dd></div><div><dt>Several phones</dt><dd>Switch between connected phones. Each transfer stays with the phone it was started for.</dd></div>
+  </dl>
+</section>
+
+<section id="connect" class="wrap">
+  <div class="top"><h2>Connected in three steps.</h2>
+  <div class="switch" role="tablist" aria-label="Connection">
+    <button type="button" role="tab" id="tab-usb" aria-controls="usb" aria-selected="true">USB cable</button>
+    <button type="button" role="tab" id="tab-wifi" aria-controls="wifi" aria-selected="false" tabindex="-1">Wi-Fi</button>
+  </div></div>
+  <div class="steps" role="tabpanel" id="usb" aria-labelledby="tab-usb"><p class="when">Fastest. Android 8 or later.</p><ol><li><svg class="art" viewBox="0 0 320 190" aria-hidden="true"><path d="M95 190V40a18 18 0 0 1 18-18h94a18 18 0 0 1 18 18v150"/><path d="M151 36h18"/><path class="q" d="M111 68h62"/><path class="q" d="M111 92h80"/><path d="M111 114h44"/><circle class="g" cx="115" cy="131" r="3.500"/><circle class="g" cx="128" cy="131" r="3.500"/><circle class="g" cx="141" cy="131" r="3.500"/><circle class="g" cx="154" cy="131" r="3.500"/><circle class="g" cx="167" cy="131" r="3.500"/><circle class="g" cx="180" cy="131" r="3.500"/><circle class="g" cx="193" cy="131" r="3.500"/><circle class="r" cx="193" cy="131" r="8.500"/><path class="q" d="M111 158h70"/></svg><h3>Get Developer options</h3><p>In Settings, tap Build number seven times.</p></li><li><svg class="art" viewBox="0 0 320 190" aria-hidden="true"><path d="M95 190V40a18 18 0 0 1 18-18h94a18 18 0 0 1 18 18v150"/><path d="M151 36h18"/><path class="q" d="M111 72h40"/><rect class="q" x="176" y="62" width="34" height="20" rx="10"/><circle class="q" cx="186" cy="72" r="5"/><path d="M111 112h48"/><rect class="g" x="176" y="102" width="34" height="20" rx="10"/><circle class="w" cx="200" cy="112" r="6.500"/><path class="q" d="M111 152h34"/><rect class="q" x="176" y="142" width="34" height="20" rx="10"/><circle class="q" cx="186" cy="152" r="5"/></svg><h3>Switch on USB debugging</h3><p>It is in Developer options.</p></li><li><svg class="art" viewBox="13 0 320 190" aria-hidden="true"><rect x="34" y="66" width="62" height="123" rx="12"/><path d="M60 76h10"/><path d="M164 172V84a10 10 0 0 1 10-10h112a10 10 0 0 1 10 10v88"/><path d="M148 172h164v7a10 10 0 0 1-10 10H158a10 10 0 0 1-10-10z"/><path d="M96 150h14c22 0 14-28 34-28h20"/><circle class="g" cx="65" cy="122" r="15"/><path class="t" d="M58 122.500l5 5 9-10"/></svg><h3>Plug in and allow</h3><p>The phone asks once if it may trust this Mac.</p></li></ol></div>
+  <div class="steps" role="tabpanel" id="wifi" aria-labelledby="tab-wifi" hidden><p class="when">No cable. Android 11 or later.</p><ol><li><svg class="art" viewBox="0 0 320 190" aria-hidden="true"><path d="M95 190V40a18 18 0 0 1 18-18h94a18 18 0 0 1 18 18v150"/><path d="M151 36h18"/><path d="M143 72a24 24 0 0 1 34 0M150 80a14 14 0 0 1 20 0"/><circle class="i" cx="160" cy="88" r="2.500"/><path d="M111 122h48"/><rect class="g" x="176" y="112" width="34" height="20" rx="10"/><circle class="w" cx="200" cy="122" r="6.500"/><path class="q" d="M111 160h34"/><rect class="q" x="176" y="150" width="34" height="20" rx="10"/><circle class="q" cx="186" cy="160" r="5"/></svg><h3>Switch on Wireless debugging</h3><p>It is in Developer options. Tap Build number seven times to get those.</p></li><li><svg class="art" viewBox="13 0 320 190" aria-hidden="true"><rect x="34" y="66" width="62" height="123" rx="12"/><path d="M60 76h10"/><path d="M164 172V84a10 10 0 0 1 10-10h112a10 10 0 0 1 10 10v88"/><path d="M148 172h164v7a10 10 0 0 1-10 10H158a10 10 0 0 1-10-10z"/><path class="k" d="M200 93h24v24h-24zm4 4v16h16v-16zm4 4h8v8h-8z"/><path class="k" d="M236 93h24v24h-24zm4 4v16h16v-16zm4 4h8v8h-8z"/><path class="k" d="M200 129h24v24h-24zm4 4v16h16v-16zm4 4h8v8h-8z"/><path class="i" d="M232 93h4v4h-4z"/><path class="i" d="M232 101h4v4h-4z"/><path class="i" d="M200 125h4v4h-4z"/><path class="i" d="M208 125h4v4h-4z"/><path class="i" d="M224 125h4v4h-4z"/><path class="i" d="M232 121h4v4h-4z"/><path class="i" d="M240 125h4v4h-4z"/><path class="i" d="M248 129h4v4h-4z"/><path class="i" d="M256 125h4v4h-4z"/><path class="i" d="M236 137h4v4h-4z"/><path class="i" d="M244 141h4v4h-4z"/><path class="i" d="M252 137h4v4h-4z"/><path class="i" d="M232 149h4v4h-4z"/><path class="i" d="M240 149h4v4h-4z"/><path class="i" d="M256 149h4v4h-4z"/><path class="i" d="M248 149h4v4h-4z"/><path class="k" d="M53.75 113h9v9h-9zm1.5 1.5v6h6v-6zm1.5 1.5h3v3h-3z"/><path class="k" d="M67.25 113h9v9h-9zm1.5 1.5v6h6v-6zm1.5 1.5h3v3h-3z"/><path class="k" d="M53.75 126.5h9v9h-9zm1.5 1.5v6h6v-6zm1.5 1.5h3v3h-3z"/><path class="i" d="M65.75 113h1.5v1.5h-1.5z"/><path class="i" d="M65.75 116h1.5v1.5h-1.5z"/><path class="i" d="M53.75 125h1.5v1.5h-1.5z"/><path class="i" d="M56.75 125h1.5v1.5h-1.5z"/><path class="i" d="M62.75 125h1.5v1.5h-1.5z"/><path class="i" d="M65.75 123.5h1.5v1.5h-1.5z"/><path class="i" d="M68.75 125h1.5v1.5h-1.5z"/><path class="i" d="M71.75 126.5h1.5v1.5h-1.5z"/><path class="i" d="M74.75 125h1.5v1.5h-1.5z"/><path class="i" d="M67.25 129.5h1.5v1.5h-1.5z"/><path class="i" d="M70.25 131h1.5v1.5h-1.5z"/><path class="i" d="M73.25 129.5h1.5v1.5h-1.5z"/><path class="i" d="M65.75 134h1.5v1.5h-1.5z"/><path class="i" d="M68.75 134h1.5v1.5h-1.5z"/><path class="i" d="M74.75 134h1.5v1.5h-1.5z"/><path class="i" d="M71.75 134h1.5v1.5h-1.5z"/><path class="r" d="M45 113v-8h8M77 105h8v8M85 137v8h-8M53 145h-8v-8"/></svg><h3>Scan the QR code</h3><p>Droidwire shows it on the Mac. On the phone, choose Pair device with QR code.</p></li><li><svg class="art" viewBox="13 0 320 190" aria-hidden="true"><rect x="34" y="66" width="62" height="123" rx="12"/><path d="M60 76h10"/><path d="M164 172V84a10 10 0 0 1 10-10h112a10 10 0 0 1 10 10v88"/><path d="M148 172h164v7a10 10 0 0 1-10 10H158a10 10 0 0 1-10-10z"/><path class="r" d="M106 118a14 14 0 0 1 0 20M115 109a27 27 0 0 1 0 38M124 100a40 40 0 0 1 0 56"/></svg><h3>Stay on one network</h3><p>The phone and the Mac need the same Wi-Fi.</p></li></ol></div>
+</section>
+
+<section id="free"><div class="wrap">
+  <h2>Free. <br>All of it.</h2>
+  <div class="deal">
+    <div><p class="big-p">Every feature is included, and the code is under the <a href="https://github.com/ajithonmain/droidwire/blob/main/LICENSE">MIT License</a>.</p>
+    <a class="btn" href="https://github.com/ajithonmain/droidwire/tree/suite-release">Read the code <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <dl><div><dt>Nothing to pay</dt><dd>No paid tier, no trial, no ads and no account.</dd></div>
+    <div><dt>Nothing sent away</dt><dd>Your data moves between phone and Mac only. No server, no analytics.</dd></div>
+    <div><dt>Open to you</dt><dd>Change the code, <a href="https://github.com/ajithonmain/droidwire/issues">report a bug</a> or send a fix.</dd></div></dl>
+  </div>
+</div></section>
+
+<section id="install" class="wrap">
+  <h2>Get Droidwire Suite.</h2>
+  <p class="big-p">One download with everything inside, and no app to install on the phone.</p>
+  <a class="btn big" href="https://github.com/ajithonmain/droidwire/releases/download/v1.5.0-alpha.1/Droidwire-Suite-1.5.0-alpha.1-arm64.dmg">Download for Mac <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <p class="fine">Version 1.5.0-alpha.1, 12 MB. Apple Silicon, macOS 12 or later.</p>
+  <ol class="after">
+    <li><h3>Drag</h3><p>Open the file and drag Droidwire Suite onto Applications.</p></li>
+    <li><h3>Unlock</h3><p>Paste this into Terminal once. macOS blocks apps without a paid Apple certificate.</p>
+      <div class="cmd one"><pre tabindex="0"><code id="open-cmd">xattr -dr com.apple.quarantine "/Applications/Droidwire Suite.app"</code></pre><button type="button" class="copy" data-copy="open-cmd">Copy</button></div></li>
+    <li><h3>Open</h3><p>Start it and connect your phone. It is an early version, so keep a backup of anything you can't replace.</p></li>
+  </ol>
+  <details id="terminal"><summary>Or let Terminal do all of it</summary>
+    <p>Downloads the same file, checks it, replaces an older Droidwire Suite and opens the app. Your settings are kept.</p>
+    <div class="cmd"><pre tabindex="0"><code id="build-cmd">cd /tmp &amp;&amp;
+curl -fLO https://github.com/ajithonmain/droidwire/releases/download/v1.5.0-alpha.1/Droidwire-Suite-1.5.0-alpha.1-arm64.dmg &amp;&amp;
+echo "2ee4118c1e8890b90531bc25728dc4416c3a547ddc2d7807a6981dd9da876c22  Droidwire-Suite-1.5.0-alpha.1-arm64.dmg" | shasum -a 256 -c &amp;&amp;
+hdiutil attach -quiet -nobrowse -mountpoint /tmp/droidwire Droidwire-Suite-1.5.0-alpha.1-arm64.dmg &amp;&amp;
+rm -rf "/Applications/Droidwire Suite.app" &amp;&amp;
+ditto "/tmp/droidwire/Droidwire Suite.app" "/Applications/Droidwire Suite.app" &amp;&amp;
+hdiutil detach -quiet /tmp/droidwire &amp;&amp;
+open "/Applications/Droidwire Suite.app"</code></pre><button type="button" class="copy" data-copy="build-cmd">Copy</button></div>
+  </details>
+</section>
 </main>
 
-<div class="wrap">
-  <footer class="foot">
-    <div><a class="brand" href="#top"><img src="logo.png" alt="" width="26" height="26">Droidwire</a><p class="about">Free, open-source Android file transfer for Mac. No account, no sign-up, no data collected.</p></div>
-    <div><h4>Product</h4><ul><li><a href="https://github.com/ajithonmain/droidwire/releases/tag/v1.4.1">Download</a></li><li><a href="#connect">Connect</a></li><li><a href="#features">Features</a></li><li><a href="#install">Install</a></li><li><a href="#faq">FAQ</a></li></ul></div>
-    <div><h4>Open source</h4><ul><li><a href="https://github.com/ajithonmain/droidwire">Source code</a></li><li><a href="https://github.com/ajithonmain/droidwire/blob/main/CONTRIBUTING.md">Contributing</a></li><li><a href="https://github.com/ajithonmain/droidwire/blob/main/SECURITY.md">Security</a></li><li><a href="https://github.com/ajithonmain/droidwire/blob/main/CHANGELOG.md">Changelog</a></li><li><a href="https://github.com/ajithonmain/droidwire/issues">Report a bug</a></li></ul></div>
-    <div><h4>Legal</h4><ul><li><a href="#terms" data-open="terms">Terms of use</a></li><li><a href="#privacy" data-open="privacy">Privacy</a></li><li><a href="#licenses" data-open="licenses">Licenses</a></li></ul></div>
-  </footer>
-  <div class="legal"><span>Made by <a href="https://ajithmjose.com">Ajith M Jose</a> &middot; &copy; 2026 &middot; MIT License</span><span>Android is a trademark of Google LLC. Not affiliated with Google or Apple.</span></div>
-</div>
+
+<footer class="foot"><div class="wrap">
+  <div class="line"><a class="brand" href="#top"><img src="suite/icon.png" alt="" width="32" height="32">Droidwire Suite</a><ul><li><a href="https://github.com/ajithonmain/droidwire/tree/suite-release">GitHub</a></li><li><a href="https://github.com/ajithonmain/droidwire/blob/main/CHANGELOG.md">Changelog</a></li><li><a href="https://github.com/ajithonmain/droidwire/blob/main/CONTRIBUTING.md">Contributing</a></li><li><a href="https://github.com/ajithonmain/droidwire/blob/main/SECURITY.md">Security</a></li><li><a href="legal.html#status">Known limits</a></li><li><a href="legal.html#privacy">Privacy</a></li><li><a href="legal.html#terms">Terms</a></li><li><a href="legal.html#licenses">Licenses</a></li></ul></div>
+  <p class="legal"><span>Made by <a href="https://ajithmjose.com">Ajith M Jose</a></span><span>Android is a trademark of Google LLC. Droidwire is an independent project, not affiliated with Google or Apple.</span></p>
+</div></footer>
 <script src="app.js" defer></script>
-<script src="demo.js" defer></script>
 </body>
 </html>
