@@ -4,6 +4,7 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "redirects": [
+    { "source": "/", "destination": "https://droidwire.pages.dev/", "permanent": true },
     { "source": "/:path*", "destination": "https://droidwire.pages.dev/:path*", "permanent": true }
   ],
   "headers": [
