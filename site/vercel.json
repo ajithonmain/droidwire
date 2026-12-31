@@ -3,6 +3,9 @@
   "installCommand": null,
   "outputDirectory": ".",
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/:path*", "destination": "https://droidwire.pages.dev/:path*", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",

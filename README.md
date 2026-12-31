@@ -6,7 +6,7 @@ Use an Android phone from a Mac: files, photos, storage, apps, notifications, cl
 >
 > **Status: beta.** Release builds are self-contained (nothing to install first) but **not yet signed or notarized**, and behaviour has been verified on only a few phones (see [Verified devices](#verified-devices)). Keep backups of anything irreplaceable before large transfers or deletes.
 >
-> **Free:** Droidwire is free to use, with no paid tier, no ads, no sign-up and no data collected. Terms of use are on the [project site](https://droidwire.vercel.app/#terms).
+> **Free:** Droidwire is free to use, with no paid tier, no ads, no sign-up and no data collected. Terms of use are on the [project site](https://droidwire.pages.dev/legal#terms).
 >
 > **License:** [MIT](LICENSE). Release binaries also contain third-party components under their own licenses; see [docs/LICENSING.md](docs/LICENSING.md) and the in-app notices.
 
